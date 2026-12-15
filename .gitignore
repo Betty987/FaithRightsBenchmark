@@ -23,3 +23,5 @@ annotation/human_validation_key.csv
 *.fdb_latexmk
 *.fls
 docs/**/*.pdf
+# Figures the paper needs to compile
+!docs/arr_paper/figures/*.pdf

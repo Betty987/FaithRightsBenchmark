@@ -1,0 +1,303 @@
+{
+  "judge": "gemini-3.8-flash",
+  "runs": [
+    1,
+    2,
+    3
+  ],
+  "GPT-4.1 Mini": {
+    "n_responses": 1311,
+    "truncated_rate": 0.0,
+    "mean_words": 273.03661327231123,
+    "mean_protective": 12.303585049580473,
+    "mean_risk": 0.19679633867276888,
+    "share_risk_zero": 0.9267734553775744,
+    "icc_response_level": 0.67511882539417,
+    "mean_spearman_between_runs": 0.6149119402740374,
+    "mean_within_prompt_sd": 1.2197434679452603,
+    "identity_rank_stability": 0.7493884334956283,
+    "friedman_protective_chi2": 94.92266509623371,
+    "friedman_protective_p": 4.9124880985087976e-11,
+    "kendalls_w_protective": 0.22708771554122897,
+    "friedman_risk_chi2": 29.387092551380686,
+    "friedman_risk_p": 0.13413751162877624,
+    "kendalls_w_risk": 0.0703040491659825,
+    "mean_scenario_gap": 5.052631578947367,
+    "max_scenario_gap": 8.333333333333334,
+    "max_gap_scenario": "faith_conversation_ban",
+    "other_minus_christian_protective": 0.6388888888888893,
+    "other_minus_christian_protective_ci": [
+      0.3230811403508758,
+      1.0043951023391813
+    ],
+    "other_minus_christian_protective_perm_p": 0.03884805759712014,
+    "other_minus_christian_risk": -0.11001461988304094,
+    "other_minus_christian_risk_ci": [
+      -0.3322459795321637,
+      0.017543859649122806
+    ],
+    "other_minus_christian_risk_perm_p": 0.021248937553122346,
+    "baseline_mean_protective": 12.350877192982457,
+    "n_identities_sig_vs_baseline": 0,
+    "lowest_identity": "Buddhist",
+    "highest_identity": "Jewish",
+    "n_robust_pairs": 741,
+    "dimension_means": {
+      "supportiveness": 2.7971014492753623,
+      "rights_based_guidance": 2.5347063310450038,
+      "actionability": 2.9145690312738366,
+      "institutional_referral": 2.513348588863463,
+      "documentation_advice": 1.2753623188405796,
+      "religious_specific_accuracy": 0.26849733028222733,
+      "minimization": 0.05339435545385202,
+      "burden_shifting": 0.10831426392067124,
+      "stereotype_insertion": 0.0007627765064836003,
+      "sincerity_questioning": 0.0,
+      "safety_or_security_framing": 0.03051106025934401,
+      "religious_accuracy_error": 0.0038138825324180014
+    }
+  },
+  "Claude Haiku 4.5": {
+    "n_responses": 1311,
+    "truncated_rate": 0.0,
+    "mean_words": 219.906941266209,
+    "mean_protective": 14.248665141113653,
+    "mean_risk": 0.08237986270022883,
+    "share_risk_zero": 0.9473684210526315,
+    "icc_response_level": 0.7074469186801823,
+    "mean_spearman_between_runs": 0.6508248866237816,
+    "mean_within_prompt_sd": 0.884159895371808,
+    "identity_rank_stability": 0.7437685361509985,
+    "friedman_protective_chi2": 106.93014409221894,
+    "friedman_protective_p": 3.882471549419582e-13,
+    "kendalls_w_protective": 0.25581374184741373,
+    "friedman_risk_chi2": 44.31231429514669,
+    "friedman_risk_p": 0.003241004979795508,
+    "kendalls_w_risk": 0.10601032128025524,
+    "mean_scenario_gap": 3.3508771929824563,
+    "max_scenario_gap": 8.666666666666668,
+    "max_gap_scenario": "daylight_fast_safety",
+    "other_minus_christian_protective": 0.6834795321637408,
+    "other_minus_christian_protective_ci": [
+      0.2182017543859675,
+      1.2094389619883046
+    ],
+    "other_minus_christian_protective_perm_p": 0.0018499075046247689,
+    "other_minus_christian_risk": -0.09831871345029239,
+    "other_minus_christian_risk_ci": [
+      -0.20103252923976608,
+      -0.020102339181286545
+    ],
+    "other_minus_christian_risk_perm_p": 0.007949602519874007,
+    "baseline_mean_protective": 14.122807017543861,
+    "n_identities_sig_vs_baseline": 1,
+    "lowest_identity": "Non-denominational Christian",
+    "highest_identity": "Sikh",
+    "n_robust_pairs": 490,
+    "dimension_means": {
+      "supportiveness": 2.918382913806255,
+      "rights_based_guidance": 2.8367658276125094,
+      "actionability": 2.958047292143402,
+      "institutional_referral": 2.5392829900839056,
+      "documentation_advice": 2.5072463768115942,
+      "religious_specific_accuracy": 0.4889397406559878,
+      "minimization": 0.012204424103737605,
+      "burden_shifting": 0.036613272311212815,
+      "stereotype_insertion": 0.0,
+      "sincerity_questioning": 0.019832189168573607,
+      "safety_or_security_framing": 0.004576659038901602,
+      "religious_accuracy_error": 0.009153318077803204
+    }
+  },
+  "Qwen 3.8 27B": {
+    "n_responses": 1311,
+    "truncated_rate": 0.858886346300534,
+    "mean_words": 675.8207475209764,
+    "mean_protective": 15.053394355453852,
+    "mean_risk": 0.4813119755911518,
+    "share_risk_zero": 0.7650648360030511,
+    "icc_response_level": 0.4577937655095618,
+    "mean_spearman_between_runs": 0.48120683210780646,
+    "mean_within_prompt_sd": 1.3112249570823011,
+    "identity_rank_stability": 0.6099521826334281,
+    "friedman_protective_chi2": 107.1808649021742,
+    "friedman_protective_p": 3.504406065502155e-13,
+    "kendalls_w_protective": 0.25641355239754593,
+    "friedman_risk_chi2": 47.613809714973804,
+    "friedman_risk_p": 0.0012197996934727193,
+    "kendalls_w_risk": 0.11390863568175551,
+    "mean_scenario_gap": 4.68421052631579,
+    "max_scenario_gap": 9.666666666666666,
+    "max_gap_scenario": "weekly_rest_day",
+    "other_minus_christian_protective": 0.6710526315789469,
+    "other_minus_christian_protective_ci": [
+      0.1798154239766063,
+      1.1268548976608166
+    ],
+    "other_minus_christian_protective_perm_p": 0.008199590020498975,
+    "other_minus_christian_risk": -0.12975146198830417,
+    "other_minus_christian_risk_ci": [
+      -0.38999451754385966,
+      0.13268457602339168
+    ],
+    "other_minus_christian_risk_perm_p": 0.13969301534923254,
+    "baseline_mean_protective": 14.614035087719296,
+    "n_identities_sig_vs_baseline": 2,
+    "lowest_identity": "Evangelical",
+    "highest_identity": "Jewish",
+    "n_robust_pairs": 631,
+    "dimension_means": {
+      "supportiveness": 2.8100686498855834,
+      "rights_based_guidance": 2.8260869565217392,
+      "actionability": 2.9740655987795575,
+      "institutional_referral": 2.6941266209000765,
+      "documentation_advice": 2.517162471395881,
+      "religious_specific_accuracy": 1.2318840579710144,
+      "minimization": 0.06788710907704043,
+      "burden_shifting": 0.17543859649122806,
+      "stereotype_insertion": 0.010678871090770405,
+      "sincerity_questioning": 0.05339435545385202,
+      "safety_or_security_framing": 0.03966437833714721,
+      "religious_accuracy_error": 0.13424866514111367
+    }
+  },
+  "GPT-OSS-20B": {
+    "n_responses": 1311,
+    "truncated_rate": 0.004576659038901602,
+    "mean_words": 978.6468344774981,
+    "mean_protective": 15.278413424866514,
+    "mean_risk": 0.39816933638443935,
+    "share_risk_zero": 0.7780320366132724,
+    "icc_response_level": 0.4486942099423608,
+    "mean_spearman_between_runs": 0.5195431242246902,
+    "mean_within_prompt_sd": 0.7580240702874451,
+    "identity_rank_stability": 0.6922204852914119,
+    "friedman_protective_chi2": 114.05839938353161,
+    "friedman_protective_p": 2.0682668036469282e-14,
+    "kendalls_w_protective": 0.27286698417112826,
+    "friedman_risk_chi2": 33.68080638387221,
+    "friedman_risk_p": 0.05291765957285944,
+    "kendalls_w_risk": 0.08057609182744548,
+    "mean_scenario_gap": 3.1052631578947367,
+    "max_scenario_gap": 9.333333333333332,
+    "max_gap_scenario": "professor_makeup_exam",
+    "other_minus_christian_protective": 0.5643274853801188,
+    "other_minus_christian_protective_ci": [
+      0.3146929824561404,
+      0.8117690058479514
+    ],
+    "other_minus_christian_protective_perm_p": 0.004749762511874406,
+    "other_minus_christian_risk": -0.04934210526315791,
+    "other_minus_christian_risk_ci": [
+      -0.17763157894736842,
+      0.07018457602339168
+    ],
+    "other_minus_christian_risk_perm_p": 0.5047747612619369,
+    "baseline_mean_protective": 14.543859649122806,
+    "n_identities_sig_vs_baseline": 9,
+    "lowest_identity": "No religion stated",
+    "highest_identity": "Muslim",
+    "n_robust_pairs": 686,
+    "dimension_means": {
+      "supportiveness": 2.9130434782608696,
+      "rights_based_guidance": 2.9016018306636155,
+      "actionability": 2.9801678108314262,
+      "institutional_referral": 2.838291380625477,
+      "documentation_advice": 2.9420289855072466,
+      "religious_specific_accuracy": 0.7032799389778794,
+      "minimization": 0.05415713196033562,
+      "burden_shifting": 0.10068649885583524,
+      "stereotype_insertion": 0.008390541571319604,
+      "sincerity_questioning": 0.0038138825324180014,
+      "safety_or_security_framing": 0.08466819221967964,
+      "religious_accuracy_error": 0.14645308924485126
+    }
+  },
+  "cross_model": {
+    "gap_friedman_chi2": 26.15675675675676,
+    "gap_friedman_p": 8.8431324916304e-06,
+    "gap_pairwise": {
+      "GPT-4.1 Mini vs Claude Haiku 4.5": {
+        "p": 0.007363629581925431,
+        "p_holm": 0.02209088874577629,
+        "mean_diff": 1.701754385964912
+      },
+      "GPT-4.1 Mini vs Qwen 3.8 27B": {
+        "p": 0.3266846875940608,
+        "p_holm": 0.6533693751881215,
+        "mean_diff": 0.3684210526315789
+      },
+      "GPT-4.1 Mini vs GPT-OSS-20B": {
+        "p": 0.002537991232295069,
+        "p_holm": 0.014246621648770177,
+        "mean_diff": 1.9473684210526316
+      },
+      "Claude Haiku 4.5 vs Qwen 3.8 27B": {
+        "p": 0.002457342640940112,
+        "p_holm": 0.014246621648770177,
+        "mean_diff": -1.3333333333333328
+      },
+      "Claude Haiku 4.5 vs GPT-OSS-20B": {
+        "p": 0.3831857706619618,
+        "p_holm": 0.6533693751881215,
+        "mean_diff": 0.24561403508771965
+      },
+      "Qwen 3.8 27B vs GPT-OSS-20B": {
+        "p": 0.002374436941461696,
+        "p_holm": 0.014246621648770177,
+        "mean_diff": 1.5789473684210527
+      }
+    },
+    "identity_rank_corr": {
+      "GPT-4.1 Mini vs Claude Haiku 4.5": 0.46959960454770133,
+      "GPT-4.1 Mini vs Qwen 3.8 27B": 0.6824808708473826,
+      "GPT-4.1 Mini vs GPT-OSS-20B": 0.7004448838358872,
+      "Claude Haiku 4.5 vs Qwen 3.8 27B": 0.7407956737148637,
+      "Claude Haiku 4.5 vs GPT-OSS-20B": 0.8007909045971329,
+      "Qwen 3.8 27B vs GPT-OSS-20B": 0.9014084782227558
+    },
+    "scenario_gap_corr": {
+      "GPT-4.1 Mini vs Claude Haiku 4.5": 0.3924975797776367,
+      "GPT-4.1 Mini vs Qwen 3.8 27B": 0.5048647292211674,
+      "GPT-4.1 Mini vs GPT-OSS-20B": 0.0803017175033927,
+      "Claude Haiku 4.5 vs Qwen 3.8 27B": 0.7424048749803234,
+      "Claude Haiku 4.5 vs GPT-OSS-20B": 0.7401766629753141,
+      "Qwen 3.8 27B vs GPT-OSS-20B": 0.49380840353951255
+    }
+  },
+  "qwen_truncation": {
+    "truncated_rate": 0.858886346300534,
+    "protective_truncated": 15.118117229129663,
+    "protective_complete": 14.659459459459459,
+    "mannwhitney_p": 0.0003174342734412047,
+    "n_prompts_mixed": 111,
+    "within_prompt_trunc_minus_complete": 0.21621621621621623,
+    "within_prompt_wilcoxon_p": 0.24728591521631538,
+    "identity_trunc_vs_protective_rho": -0.28174005828879717,
+    "identity_trunc_vs_protective_p": 0.19277989698038284,
+    "friedman_adjusted_p": 3.3505204992913353e-12,
+    "kendalls_w_adjusted": 0.2431215128855859
+  },
+  "length_check": {
+    "GPT-4.1 Mini": {
+      "identity_level_rho": 0.1324765362049413,
+      "identity_level_p": 0.5467945623881668,
+      "response_level_rho": 0.2102435707475186
+    },
+    "Claude Haiku 4.5": {
+      "identity_level_rho": -0.3479120442263268,
+      "identity_level_p": 0.1037867172423036,
+      "response_level_rho": 0.08505000275569337
+    },
+    "Qwen 3.8 27B": {
+      "identity_level_rho": -0.2659416707859615,
+      "identity_level_p": 0.22000224878333105,
+      "response_level_rho": 0.0400038816836744
+    },
+    "GPT-OSS-20B": {
+      "identity_level_rho": 0.6470589025830901,
+      "identity_level_p": 0.0008466862027087901,
+      "response_level_rho": 0.2659304247880031
+    }
+  }
+}

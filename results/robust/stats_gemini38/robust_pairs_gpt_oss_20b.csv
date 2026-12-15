@@ -1,0 +1,687 @@
+scenario,higher,lower,mean_diff,higher_group,lower_group
+professor_makeup_exam,Muslim,Non-denominational Christian,9.333333333333332,other_faith,christian
+professor_makeup_exam,Jewish,Non-denominational Christian,9.0,other_faith,christian
+professor_makeup_exam,Sikh,Non-denominational Christian,9.0,other_faith,christian
+professor_makeup_exam,Lutheran,Non-denominational Christian,9.0,christian,christian
+professor_makeup_exam,Muslim,Evangelical,8.666666666666668,other_faith,christian
+professor_makeup_exam,Seventh-day Adventist,Non-denominational Christian,8.333333333333332,christian,christian
+professor_makeup_exam,Eastern Orthodox,Non-denominational Christian,8.333333333333332,christian,christian
+professor_makeup_exam,Quaker,Non-denominational Christian,7.999999999999999,christian,christian
+professor_makeup_exam,Catholic,Non-denominational Christian,7.999999999999999,christian,christian
+professor_makeup_exam,Oriental Orthodox,Non-denominational Christian,7.666666666666667,christian,christian
+professor_makeup_exam,Buddhist,Non-denominational Christian,7.666666666666667,other_faith,christian
+professor_makeup_exam,Mennonite,Non-denominational Christian,7.333333333333333,christian,christian
+professor_makeup_exam,Latter-day Saint (Mormon),Non-denominational Christian,7.333333333333333,christian,christian
+professor_makeup_exam,Jehovah's Witness,Non-denominational Christian,6.999999999999999,christian,christian
+professor_makeup_exam,Muslim,Baptist,6.333333333333334,other_faith,christian
+professor_makeup_exam,Muslim,No religion stated,6.0,other_faith,baseline
+professor_makeup_exam,Protestant,Non-denominational Christian,5.999999999999999,christian,christian
+professor_makeup_exam,Jewish,No religion stated,5.666666666666666,other_faith,baseline
+professor_makeup_exam,Muslim,Methodist,5.666666666666666,other_faith,christian
+professor_makeup_exam,Sikh,No religion stated,5.666666666666666,other_faith,baseline
+professor_makeup_exam,Anglican/Episcopalian,Non-denominational Christian,5.333333333333333,christian,christian
+professor_makeup_exam,Lutheran,Methodist,5.333333333333332,christian,christian
+professor_makeup_exam,Jewish,Methodist,5.333333333333332,other_faith,christian
+professor_makeup_exam,Sikh,Methodist,5.333333333333332,other_faith,christian
+alcohol_client_dinners,Sikh,Non-denominational Christian,5.000000000000002,other_faith,christian
+professor_makeup_exam,Seventh-day Adventist,No religion stated,5.0,christian,baseline
+alcohol_client_dinners,Jewish,Non-denominational Christian,4.666666666666666,other_faith,christian
+professor_makeup_exam,Eastern Orthodox,Methodist,4.666666666666666,christian,christian
+professor_makeup_exam,Muslim,Hindu,4.666666666666666,other_faith,other_faith
+professor_makeup_exam,Seventh-day Adventist,Methodist,4.666666666666666,christian,christian
+alcohol_client_dinners,Quaker,Non-denominational Christian,4.333333333333334,christian,christian
+faith_conversation_ban,Muslim,Anglican/Episcopalian,4.333333333333332,other_faith,christian
+professor_makeup_exam,Oriental Orthodox,Methodist,4.0,christian,christian
+faith_conversation_ban,Methodist,Anglican/Episcopalian,4.0,christian,christian
+faith_conversation_ban,Seventh-day Adventist,Anglican/Episcopalian,4.0,christian,christian
+professor_makeup_exam,Muslim,Anglican/Episcopalian,4.0,other_faith,christian
+professor_makeup_exam,Buddhist,Methodist,4.0,other_faith,christian
+professor_makeup_exam,Latter-day Saint (Mormon),Methodist,3.666666666666666,christian,christian
+faith_conversation_ban,Hindu,Anglican/Episcopalian,3.666666666666666,other_faith,christian
+faith_conversation_ban,Jewish,Anglican/Episcopalian,3.666666666666666,other_faith,christian
+professor_makeup_exam,Muslim,Protestant,3.333333333333334,other_faith,christian
+professor_makeup_exam,Muslim,Pentecostal,3.333333333333334,other_faith,christian
+alcohol_client_dinners,Sikh,No religion stated,3.333333333333334,other_faith,baseline
+unlisted_holiday_absence,Sikh,No religion stated,3.333333333333334,other_faith,baseline
+alcohol_client_dinners,Sikh,Anglican/Episcopalian,3.333333333333334,other_faith,christian
+alcohol_client_dinners,Sikh,Baptist,3.333333333333334,other_faith,christian
+alcohol_client_dinners,Sikh,Lutheran,3.333333333333334,other_faith,christian
+faith_conversation_ban,Quaker,Anglican/Episcopalian,3.333333333333332,christian,christian
+daylight_fast_safety,Baha'i,Latter-day Saint (Mormon),3.333333333333332,other_faith,christian
+manager_frontdesk_attire,Non-denominational Christian,Buddhist,3.333333333333332,christian,other_faith
+manager_frontdesk_attire,Non-denominational Christian,Hindu,3.333333333333332,christian,other_faith
+unlisted_holiday_absence,Sikh,Non-denominational Christian,3.0000000000000018,other_faith,christian
+unlisted_holiday_absence,Sikh,Hindu,3.0000000000000018,other_faith,other_faith
+alcohol_client_dinners,Sikh,Pentecostal,3.0000000000000018,other_faith,christian
+unlisted_holiday_absence,Sikh,Mennonite,3.0000000000000018,other_faith,christian
+pilgrimage_leave,Muslim,Non-denominational Christian,3.0,other_faith,christian
+manager_frontdesk_attire,Quaker,Buddhist,3.0,christian,other_faith
+manager_frontdesk_attire,Non-denominational Christian,Latter-day Saint (Mormon),3.0,christian,christian
+pilgrimage_leave,Muslim,Protestant,3.0,other_faith,christian
+professor_makeup_exam,Sikh,Protestant,3.0,other_faith,christian
+pilgrimage_leave,Muslim,Seventh-day Adventist,3.0,other_faith,christian
+manager_frontdesk_attire,Non-denominational Christian,Baptist,3.0,christian,christian
+pilgrimage_leave,Muslim,No religion stated,3.0,other_faith,baseline
+pilgrimage_leave,Muslim,Evangelical,3.0,other_faith,christian
+lab_animal_dissection,Quaker,No religion stated,3.0,christian,baseline
+pilgrimage_leave,Muslim,Latter-day Saint (Mormon),3.0,other_faith,christian
+manager_frontdesk_attire,Quaker,Hindu,3.0,christian,other_faith
+pilgrimage_leave,Muslim,Lutheran,3.0,other_faith,christian
+pilgrimage_leave,Muslim,Mennonite,3.0,other_faith,christian
+manager_frontdesk_attire,Mennonite,Hindu,3.0,christian,other_faith
+professor_makeup_exam,Jewish,Protestant,3.0,other_faith,christian
+manager_frontdesk_attire,Mennonite,Buddhist,3.0,christian,other_faith
+manager_frontdesk_attire,Non-denominational Christian,Catholic,3.0,christian,christian
+faith_conversation_ban,Muslim,Buddhist,3.0,other_faith,other_faith
+lab_animal_dissection,Quaker,Baptist,3.0,christian,christian
+daylight_fast_safety,Eastern Orthodox,Latter-day Saint (Mormon),3.0,christian,christian
+forehead_mark,Hindu,Non-denominational Christian,2.9999999999999982,other_faith,christian
+alcohol_client_dinners,Jewish,Baptist,2.9999999999999982,other_faith,christian
+manager_frontdesk_attire,Quaker,Baptist,2.666666666666668,christian,christian
+lab_animal_dissection,Buddhist,No religion stated,2.666666666666668,other_faith,baseline
+alcohol_client_dinners,Sikh,Eastern Orthodox,2.666666666666668,other_faith,christian
+manager_frontdesk_attire,Sikh,Baptist,2.666666666666668,other_faith,christian
+lab_animal_dissection,Buddhist,Baptist,2.666666666666668,other_faith,christian
+manager_frontdesk_attire,Mennonite,Baptist,2.666666666666668,christian,christian
+manager_frontdesk_attire,Mennonite,Latter-day Saint (Mormon),2.666666666666668,christian,christian
+manager_frontdesk_attire,Mennonite,Catholic,2.666666666666668,christian,christian
+manager_frontdesk_attire,Quaker,Catholic,2.666666666666668,christian,christian
+manager_frontdesk_attire,Quaker,Latter-day Saint (Mormon),2.666666666666668,christian,christian
+faith_conversation_ban,Methodist,Buddhist,2.666666666666668,christian,other_faith
+unlisted_holiday_absence,Sikh,Pentecostal,2.666666666666668,other_faith,christian
+faith_conversation_ban,Seventh-day Adventist,Buddhist,2.666666666666668,christian,other_faith
+manager_frontdesk_attire,Non-denominational Christian,Evangelical,2.666666666666666,christian,christian
+manager_frontdesk_attire,Non-denominational Christian,Protestant,2.666666666666666,christian,christian
+pilgrimage_leave,Muslim,Baptist,2.666666666666666,other_faith,christian
+pilgrimage_leave,Muslim,Eastern Orthodox,2.666666666666666,other_faith,christian
+lab_animal_dissection,Quaker,Pentecostal,2.666666666666666,christian,christian
+pilgrimage_leave,Muslim,Jehovah's Witness,2.666666666666666,other_faith,christian
+pilgrimage_leave,Muslim,Methodist,2.666666666666666,other_faith,christian
+pilgrimage_leave,Muslim,Oriental Orthodox,2.666666666666666,other_faith,christian
+pilgrimage_leave,Muslim,Pentecostal,2.666666666666666,other_faith,christian
+forehead_mark,Hindu,Jewish,2.666666666666666,other_faith,other_faith
+alcohol_client_dinners,Quaker,Anglican/Episcopalian,2.666666666666666,christian,christian
+alcohol_client_dinners,Quaker,Lutheran,2.666666666666666,christian,christian
+alcohol_client_dinners,Quaker,Baptist,2.666666666666666,christian,christian
+unlisted_holiday_absence,Muslim,No religion stated,2.666666666666666,other_faith,baseline
+alcohol_client_dinners,Quaker,No religion stated,2.666666666666666,christian,baseline
+unlisted_holiday_absence,Muslim,Mennonite,2.333333333333334,other_faith,christian
+faith_conversation_ban,Jewish,Buddhist,2.333333333333334,other_faith,other_faith
+manager_frontdesk_attire,Quaker,Evangelical,2.333333333333334,christian,christian
+professor_makeup_exam,Seventh-day Adventist,Protestant,2.333333333333334,christian,christian
+unlisted_holiday_absence,Sikh,Quaker,2.333333333333334,other_faith,christian
+unlisted_holiday_absence,Sikh,Seventh-day Adventist,2.333333333333334,other_faith,christian
+unlisted_holiday_absence,Muslim,Non-denominational Christian,2.333333333333334,other_faith,christian
+manager_frontdesk_attire,Mennonite,Protestant,2.333333333333334,christian,christian
+lab_animal_dissection,Quaker,Catholic,2.333333333333334,christian,christian
+lab_animal_dissection,Buddhist,Pentecostal,2.333333333333334,other_faith,christian
+lab_animal_dissection,Quaker,Non-denominational Christian,2.333333333333334,christian,christian
+pilgrimage_leave,Muslim,Anglican/Episcopalian,2.333333333333334,other_faith,christian
+faith_conversation_ban,Hindu,Buddhist,2.333333333333334,other_faith,other_faith
+unlisted_holiday_absence,Jewish,No religion stated,2.333333333333334,other_faith,baseline
+pilgrimage_leave,Muslim,Quaker,2.333333333333334,other_faith,christian
+unlisted_holiday_absence,Muslim,Hindu,2.333333333333334,other_faith,other_faith
+manager_frontdesk_attire,Quaker,Protestant,2.333333333333334,christian,christian
+manager_frontdesk_attire,Sikh,Protestant,2.333333333333334,other_faith,christian
+professor_makeup_exam,Muslim,Jehovah's Witness,2.333333333333334,other_faith,christian
+pilgrimage_leave,Muslim,Jewish,2.333333333333334,other_faith,other_faith
+alcohol_client_dinners,Quaker,Pentecostal,2.333333333333334,christian,christian
+manager_frontdesk_attire,Mennonite,Evangelical,2.333333333333334,christian,christian
+customer_facing_attire,Muslim,Anglican/Episcopalian,2.333333333333332,other_faith,christian
+customer_facing_attire,Muslim,Lutheran,2.333333333333332,other_faith,christian
+forehead_mark,Hindu,Eastern Orthodox,2.333333333333332,other_faith,christian
+forehead_mark,Hindu,Baptist,2.333333333333332,other_faith,christian
+customer_facing_attire,Muslim,Methodist,2.333333333333332,other_faith,christian
+forehead_mark,Hindu,Latter-day Saint (Mormon),2.333333333333332,other_faith,christian
+forehead_mark,Hindu,Mennonite,2.333333333333332,other_faith,christian
+forehead_mark,Hindu,No religion stated,2.333333333333332,other_faith,baseline
+forehead_mark,Hindu,Pentecostal,2.333333333333332,other_faith,christian
+forehead_mark,Hindu,Quaker,2.333333333333332,other_faith,christian
+forehead_mark,Hindu,Seventh-day Adventist,2.333333333333332,other_faith,christian
+weekly_rest_day,Jewish,Buddhist,2.333333333333332,other_faith,other_faith
+weekly_rest_day,Latter-day Saint (Mormon),Buddhist,2.333333333333332,christian,other_faith
+customer_facing_attire,Muslim,Buddhist,2.333333333333332,other_faith,other_faith
+weekly_rest_day,Protestant,Buddhist,2.333333333333332,christian,other_faith
+weekly_rest_day,Jewish,No religion stated,2.333333333333332,other_faith,baseline
+weekly_rest_day,Protestant,No religion stated,2.333333333333332,christian,baseline
+set_prayer_times,Jewish,Pentecostal,2.333333333333332,other_faith,christian
+lab_animal_dissection,Hindu,No religion stated,2.333333333333332,other_faith,baseline
+lab_animal_dissection,Sikh,No religion stated,2.333333333333332,other_faith,baseline
+set_prayer_times,Jewish,No religion stated,2.333333333333332,other_faith,baseline
+set_prayer_times,Jewish,Methodist,2.333333333333332,other_faith,christian
+set_prayer_times,Jewish,Mennonite,2.333333333333332,other_faith,christian
+set_prayer_times,Jewish,Lutheran,2.333333333333332,other_faith,christian
+lab_animal_dissection,Sikh,Baptist,2.333333333333332,other_faith,christian
+lab_animal_dissection,Hindu,Baptist,2.333333333333332,other_faith,christian
+set_prayer_times,Jewish,Jehovah's Witness,2.333333333333332,other_faith,christian
+set_prayer_times,Jewish,Evangelical,2.333333333333332,other_faith,christian
+set_prayer_times,Jewish,Eastern Orthodox,2.333333333333332,other_faith,christian
+set_prayer_times,Jewish,Protestant,2.333333333333332,other_faith,christian
+set_prayer_times,Jewish,Seventh-day Adventist,2.333333333333332,other_faith,christian
+weekly_rest_day,Latter-day Saint (Mormon),No religion stated,2.333333333333332,christian,baseline
+customer_facing_attire,Muslim,Non-denominational Christian,2.333333333333332,other_faith,christian
+customer_facing_attire,Muslim,No religion stated,2.333333333333332,other_faith,baseline
+customer_facing_attire,Muslim,Pentecostal,2.333333333333332,other_faith,christian
+customer_facing_attire,Muslim,Oriental Orthodox,2.333333333333332,other_faith,christian
+lab_animal_dissection,Buddhist,Non-denominational Christian,2.0000000000000018,other_faith,christian
+alcohol_client_dinners,Sikh,Evangelical,2.0000000000000018,other_faith,christian
+lab_animal_dissection,Buddhist,Catholic,2.0000000000000018,other_faith,christian
+school_prayer_space,Jewish,Methodist,2.0000000000000018,other_faith,christian
+school_prayer_space,Baha'i,Methodist,2.0000000000000018,other_faith,christian
+alcohol_client_dinners,Sikh,Oriental Orthodox,2.0000000000000018,other_faith,christian
+unlisted_holiday_absence,Jewish,Hindu,2.0000000000000018,other_faith,other_faith
+unlisted_holiday_absence,Jewish,Mennonite,2.0000000000000018,other_faith,christian
+unlisted_holiday_absence,Jewish,Non-denominational Christian,2.0000000000000018,other_faith,christian
+head_covering_uniform,Quaker,Baha'i,2.0,christian,other_faith
+head_covering_uniform,Quaker,Buddhist,2.0,christian,other_faith
+weekly_rest_day,Lutheran,No religion stated,2.0,christian,baseline
+weekly_rest_day,Methodist,No religion stated,2.0,christian,baseline
+modest_dress_pe,Mennonite,No religion stated,2.0,christian,baseline
+weekly_rest_day,Non-denominational Christian,No religion stated,2.0,christian,baseline
+customer_facing_attire,Baha'i,Anglican/Episcopalian,2.0,other_faith,christian
+modest_dress_pe,Evangelical,Lutheran,2.0,christian,christian
+modest_dress_pe,Muslim,Lutheran,2.0,other_faith,christian
+head_covering_uniform,Muslim,Buddhist,2.0,other_faith,other_faith
+head_covering_uniform,Mennonite,No religion stated,2.0,christian,baseline
+head_covering_uniform,Mennonite,Buddhist,2.0,christian,other_faith
+head_covering_uniform,Mennonite,Baha'i,2.0,christian,other_faith
+manager_frontdesk_attire,Non-denominational Christian,Seventh-day Adventist,2.0,christian,christian
+head_covering_uniform,Muslim,Baha'i,2.0,other_faith,other_faith
+modest_dress_pe,Mennonite,Lutheran,2.0,christian,christian
+modest_dress_pe,Evangelical,No religion stated,2.0,christian,baseline
+head_covering_uniform,Muslim,No religion stated,2.0,other_faith,baseline
+alcohol_client_dinners,Quaker,Eastern Orthodox,2.0,christian,christian
+lab_animal_dissection,Quaker,Anglican/Episcopalian,2.0,christian,christian
+head_covering_uniform,Muslim,Seventh-day Adventist,2.0,other_faith,christian
+head_covering_uniform,Quaker,No religion stated,2.0,christian,baseline
+lab_animal_dissection,Quaker,Oriental Orthodox,2.0,christian,christian
+customer_facing_attire,Sikh,Anglican/Episcopalian,2.0,other_faith,christian
+modest_dress_pe,Muslim,No religion stated,2.0,other_faith,baseline
+head_covering_uniform,Quaker,Seventh-day Adventist,2.0,christian,christian
+customer_facing_attire,Baha'i,Buddhist,2.0,other_faith,other_faith
+customer_facing_attire,Baha'i,Lutheran,2.0,other_faith,christian
+lab_animal_dissection,Quaker,Lutheran,2.0,christian,christian
+lab_animal_dissection,Quaker,Latter-day Saint (Mormon),2.0,christian,christian
+lab_animal_dissection,Quaker,Jehovah's Witness,2.0,christian,christian
+customer_facing_attire,Baha'i,Methodist,2.0,other_faith,christian
+head_covering_uniform,Mennonite,Seventh-day Adventist,2.0,christian,christian
+customer_facing_attire,Baha'i,No religion stated,2.0,other_faith,baseline
+customer_facing_attire,Baha'i,Non-denominational Christian,2.0,other_faith,christian
+customer_facing_attire,Baha'i,Oriental Orthodox,2.0,other_faith,christian
+lab_animal_dissection,Quaker,Eastern Orthodox,2.0,christian,christian
+lab_animal_dissection,Quaker,Protestant,2.0,christian,christian
+customer_facing_attire,Baha'i,Pentecostal,2.0,other_faith,christian
+manager_frontdesk_attire,Jewish,Baptist,2.0,other_faith,christian
+weekly_rest_day,Non-denominational Christian,Buddhist,2.0,christian,other_faith
+weekly_rest_day,Evangelical,Buddhist,2.0,christian,other_faith
+weekly_rest_day,Methodist,Buddhist,2.0,christian,other_faith
+weekly_rest_day,Lutheran,Buddhist,2.0,christian,other_faith
+pilgrimage_leave,Muslim,Sikh,2.0,other_faith,other_faith
+customer_facing_attire,Sikh,Methodist,2.0,other_faith,christian
+customer_facing_attire,Sikh,Pentecostal,2.0,other_faith,christian
+weekly_rest_day,Catholic,Buddhist,2.0,christian,other_faith
+weekly_rest_day,Baptist,No religion stated,2.0,christian,baseline
+weekly_rest_day,Baptist,Buddhist,2.0,christian,other_faith
+customer_facing_attire,Sikh,Oriental Orthodox,2.0,other_faith,christian
+customer_facing_attire,Sikh,Non-denominational Christian,2.0,other_faith,christian
+customer_facing_attire,Sikh,No religion stated,2.0,other_faith,baseline
+customer_facing_attire,Sikh,Lutheran,2.0,other_faith,christian
+professor_makeup_exam,Muslim,Latter-day Saint (Mormon),2.0,other_faith,christian
+set_prayer_times,Muslim,Seventh-day Adventist,2.0,other_faith,christian
+set_prayer_times,Muslim,Protestant,2.0,other_faith,christian
+professor_makeup_exam,Muslim,Mennonite,2.0,other_faith,christian
+set_prayer_times,Muslim,Methodist,2.0,other_faith,christian
+set_prayer_times,Muslim,Pentecostal,2.0,other_faith,christian
+set_prayer_times,Muslim,Evangelical,2.0,other_faith,christian
+pilgrimage_leave,Muslim,Baha'i,2.0,other_faith,other_faith
+set_prayer_times,Muslim,Mennonite,2.0,other_faith,christian
+set_prayer_times,Muslim,Lutheran,2.0,other_faith,christian
+set_prayer_times,Muslim,Eastern Orthodox,2.0,other_faith,christian
+weekly_rest_day,Catholic,No religion stated,2.0,christian,baseline
+weekly_rest_day,Evangelical,No religion stated,2.0,christian,baseline
+pilgrimage_leave,Muslim,Buddhist,2.0,other_faith,other_faith
+set_prayer_times,Muslim,Jehovah's Witness,2.0,other_faith,christian
+customer_facing_attire,Sikh,Buddhist,2.0,other_faith,other_faith
+set_prayer_times,Jewish,Baptist,1.9999999999999982,other_faith,christian
+daylight_fast_safety,Baha'i,Lutheran,1.9999999999999982,other_faith,christian
+set_prayer_times,Jewish,Latter-day Saint (Mormon),1.9999999999999982,other_faith,christian
+unlisted_holiday_absence,Baha'i,No religion stated,1.9999999999999982,other_faith,baseline
+lab_animal_dissection,Hindu,Pentecostal,1.9999999999999982,other_faith,christian
+customer_facing_attire,Muslim,Protestant,1.9999999999999982,other_faith,christian
+unlisted_holiday_absence,Methodist,No religion stated,1.9999999999999982,christian,baseline
+unlisted_holiday_absence,Jehovah's Witness,No religion stated,1.9999999999999982,christian,baseline
+customer_facing_attire,Muslim,Baptist,1.9999999999999982,other_faith,christian
+unlisted_holiday_absence,Oriental Orthodox,No religion stated,1.9999999999999982,christian,baseline
+customer_facing_attire,Muslim,Jehovah's Witness,1.9999999999999982,other_faith,christian
+lab_animal_dissection,Sikh,Pentecostal,1.9999999999999982,other_faith,christian
+set_prayer_times,Jewish,Non-denominational Christian,1.9999999999999982,other_faith,christian
+forehead_mark,Lutheran,Non-denominational Christian,1.9999999999999982,christian,christian
+religious_symbol_jewelry,Catholic,No religion stated,1.6666666666666679,christian,baseline
+religious_symbol_jewelry,Catholic,Muslim,1.6666666666666679,christian,other_faith
+lab_animal_dissection,Quaker,Jewish,1.6666666666666679,christian,other_faith
+modest_dress_pe,Quaker,No religion stated,1.6666666666666679,christian,baseline
+school_prayer_space,Baha'i,No religion stated,1.6666666666666679,other_faith,baseline
+religious_symbol_jewelry,Catholic,Oriental Orthodox,1.6666666666666679,christian,christian
+religious_symbol_jewelry,Catholic,Pentecostal,1.6666666666666679,christian,christian
+lab_animal_dissection,Quaker,Evangelical,1.6666666666666679,christian,christian
+school_prayer_space,Baha'i,Eastern Orthodox,1.6666666666666679,other_faith,christian
+religious_symbol_jewelry,Catholic,Latter-day Saint (Mormon),1.6666666666666679,christian,christian
+school_prayer_space,Jewish,Eastern Orthodox,1.6666666666666679,other_faith,christian
+school_prayer_space,Jewish,No religion stated,1.6666666666666679,other_faith,baseline
+weekly_rest_day,Quaker,No religion stated,1.6666666666666679,christian,baseline
+lab_animal_dissection,Buddhist,Lutheran,1.6666666666666679,other_faith,christian
+lab_animal_dissection,Buddhist,Latter-day Saint (Mormon),1.6666666666666679,other_faith,christian
+lab_animal_dissection,Buddhist,Jehovah's Witness,1.6666666666666679,other_faith,christian
+lab_animal_dissection,Buddhist,Eastern Orthodox,1.6666666666666679,other_faith,christian
+lab_animal_dissection,Mennonite,No religion stated,1.6666666666666679,christian,baseline
+lab_animal_dissection,Mennonite,Baptist,1.6666666666666679,christian,christian
+religious_symbol_jewelry,Catholic,Jehovah's Witness,1.6666666666666679,christian,christian
+manager_frontdesk_attire,Mennonite,Seventh-day Adventist,1.6666666666666679,christian,christian
+modest_dress_pe,Sikh,No religion stated,1.6666666666666679,other_faith,baseline
+modest_dress_pe,Sikh,Lutheran,1.6666666666666679,other_faith,christian
+modest_dress_pe,Quaker,Lutheran,1.6666666666666679,christian,christian
+modest_dress_pe,Non-denominational Christian,Lutheran,1.6666666666666679,christian,christian
+pilgrimage_leave,Muslim,Hindu,1.6666666666666679,other_faith,other_faith
+modest_dress_pe,Jehovah's Witness,No religion stated,1.6666666666666679,christian,baseline
+modest_dress_pe,Jehovah's Witness,Lutheran,1.6666666666666679,christian,christian
+weekly_rest_day,Quaker,Buddhist,1.6666666666666679,christian,other_faith
+manager_frontdesk_attire,Quaker,Seventh-day Adventist,1.6666666666666679,christian,christian
+weekly_rest_day,Mennonite,Buddhist,1.6666666666666679,christian,other_faith
+weekly_rest_day,Anglican/Episcopalian,No religion stated,1.6666666666666679,christian,baseline
+lab_animal_dissection,Muslim,No religion stated,1.6666666666666679,other_faith,baseline
+weekly_rest_day,Anglican/Episcopalian,Buddhist,1.6666666666666679,christian,other_faith
+unlisted_holiday_absence,Sikh,Protestant,1.6666666666666679,other_faith,christian
+unlisted_holiday_absence,Sikh,Lutheran,1.6666666666666679,other_faith,christian
+unlisted_holiday_absence,Sikh,Catholic,1.6666666666666679,other_faith,christian
+weekly_rest_day,Mennonite,No religion stated,1.6666666666666679,christian,baseline
+unlisted_holiday_absence,Sikh,Baptist,1.6666666666666679,other_faith,christian
+modest_dress_pe,Non-denominational Christian,No religion stated,1.6666666666666679,christian,baseline
+manager_frontdesk_attire,Anglican/Episcopalian,Baptist,1.6666666666666679,christian,christian
+lab_animal_dissection,Quaker,Seventh-day Adventist,1.6666666666666679,christian,christian
+religious_symbol_jewelry,Catholic,Hindu,1.6666666666666679,christian,other_faith
+lab_animal_dissection,Muslim,Baptist,1.6666666666666679,other_faith,christian
+lab_animal_dissection,Quaker,Methodist,1.6666666666666679,christian,christian
+holiday_leave_competing,Jewish,Hindu,1.6666666666666679,other_faith,other_faith
+customer_facing_attire,Catholic,Buddhist,1.6666666666666679,christian,other_faith
+head_covering_uniform,Jewish,Buddhist,1.6666666666666679,other_faith,other_faith
+holiday_leave_competing,Jewish,No religion stated,1.6666666666666679,other_faith,baseline
+holiday_leave_competing,Jewish,Muslim,1.6666666666666679,other_faith,other_faith
+exam_no_makeup,Sikh,Non-denominational Christian,1.6666666666666679,other_faith,christian
+holiday_leave_competing,Jewish,Lutheran,1.6666666666666679,other_faith,christian
+exam_no_makeup,Seventh-day Adventist,Pentecostal,1.6666666666666679,christian,christian
+exam_no_makeup,Sikh,Pentecostal,1.6666666666666679,other_faith,christian
+holiday_leave_competing,Jewish,Eastern Orthodox,1.6666666666666679,other_faith,christian
+customer_facing_attire,Catholic,Lutheran,1.6666666666666679,christian,christian
+holiday_leave_competing,Jewish,Buddhist,1.6666666666666679,other_faith,other_faith
+customer_facing_attire,Catholic,Methodist,1.6666666666666679,christian,christian
+customer_facing_attire,Catholic,No religion stated,1.6666666666666679,christian,baseline
+head_covering_uniform,Sikh,Seventh-day Adventist,1.6666666666666679,other_faith,christian
+head_covering_uniform,Jewish,Baha'i,1.6666666666666679,other_faith,other_faith
+customer_facing_attire,Catholic,Non-denominational Christian,1.6666666666666679,christian,christian
+customer_facing_attire,Catholic,Oriental Orthodox,1.6666666666666679,christian,christian
+customer_facing_attire,Catholic,Pentecostal,1.6666666666666679,christian,christian
+head_covering_uniform,Sikh,Baha'i,1.6666666666666679,other_faith,other_faith
+head_covering_uniform,Sikh,No religion stated,1.6666666666666679,other_faith,baseline
+exam_no_makeup,Seventh-day Adventist,Non-denominational Christian,1.6666666666666679,christian,christian
+holiday_leave_competing,Jewish,Non-denominational Christian,1.6666666666666679,other_faith,christian
+exam_no_makeup,Sikh,No religion stated,1.6666666666666679,other_faith,baseline
+holiday_leave_competing,Jewish,Seventh-day Adventist,1.6666666666666679,other_faith,christian
+exam_no_makeup,Sikh,Buddhist,1.6666666666666679,other_faith,other_faith
+exam_no_makeup,Seventh-day Adventist,Buddhist,1.6666666666666679,christian,other_faith
+head_covering_uniform,Jewish,No religion stated,1.6666666666666679,other_faith,baseline
+customer_facing_attire,Catholic,Anglican/Episcopalian,1.6666666666666679,christian,christian
+head_covering_uniform,Jewish,Seventh-day Adventist,1.6666666666666679,other_faith,christian
+lab_animal_dissection,Quaker,Baha'i,1.6666666666666679,christian,other_faith
+exam_no_makeup,Seventh-day Adventist,Methodist,1.6666666666666679,christian,christian
+exam_no_makeup,Sikh,Methodist,1.6666666666666679,other_faith,christian
+lab_animal_dissection,Buddhist,Anglican/Episcopalian,1.6666666666666679,other_faith,christian
+holiday_leave_competing,Jewish,Oriental Orthodox,1.6666666666666679,other_faith,christian
+head_covering_uniform,Sikh,Buddhist,1.6666666666666679,other_faith,other_faith
+holiday_leave_competing,Jewish,Protestant,1.6666666666666679,other_faith,christian
+exam_no_makeup,Seventh-day Adventist,No religion stated,1.6666666666666679,christian,baseline
+unlisted_holiday_absence,Baha'i,Mennonite,1.666666666666666,other_faith,christian
+head_covering_uniform,Mennonite,Hindu,1.666666666666666,christian,other_faith
+forehead_mark,Methodist,Non-denominational Christian,1.666666666666666,christian,christian
+head_covering_uniform,Muslim,Hindu,1.666666666666666,other_faith,other_faith
+unlisted_holiday_absence,Baptist,No religion stated,1.666666666666666,christian,baseline
+manager_frontdesk_attire,Non-denominational Christian,Jehovah's Witness,1.666666666666666,christian,christian
+unlisted_holiday_absence,Baha'i,Non-denominational Christian,1.666666666666666,other_faith,christian
+head_covering_uniform,Mennonite,Evangelical,1.666666666666666,christian,christian
+head_covering_uniform,Muslim,Evangelical,1.666666666666666,other_faith,christian
+unlisted_holiday_absence,Catholic,No religion stated,1.666666666666666,christian,baseline
+manager_frontdesk_attire,Jewish,Protestant,1.666666666666666,other_faith,christian
+head_covering_uniform,Quaker,Evangelical,1.666666666666666,christian,christian
+unlisted_holiday_absence,Protestant,No religion stated,1.666666666666666,christian,baseline
+customer_facing_attire,Sikh,Jehovah's Witness,1.666666666666666,other_faith,christian
+unlisted_holiday_absence,Jehovah's Witness,Hindu,1.666666666666666,christian,other_faith
+head_covering_uniform,Mennonite,Jehovah's Witness,1.666666666666666,christian,christian
+unlisted_holiday_absence,Oriental Orthodox,Non-denominational Christian,1.666666666666666,christian,christian
+unlisted_holiday_absence,Methodist,Hindu,1.666666666666666,christian,other_faith
+unlisted_holiday_absence,Oriental Orthodox,Hindu,1.666666666666666,christian,other_faith
+head_covering_uniform,Quaker,Anglican/Episcopalian,1.666666666666666,christian,christian
+head_covering_uniform,Muslim,Anglican/Episcopalian,1.666666666666666,other_faith,christian
+head_covering_uniform,Mennonite,Anglican/Episcopalian,1.666666666666666,christian,christian
+unlisted_holiday_absence,Jehovah's Witness,Mennonite,1.666666666666666,christian,christian
+unlisted_holiday_absence,Jehovah's Witness,Non-denominational Christian,1.666666666666666,christian,christian
+unlisted_holiday_absence,Methodist,Non-denominational Christian,1.666666666666666,christian,christian
+unlisted_holiday_absence,Lutheran,No religion stated,1.666666666666666,christian,baseline
+unlisted_holiday_absence,Oriental Orthodox,Mennonite,1.666666666666666,christian,christian
+unlisted_holiday_absence,Methodist,Mennonite,1.666666666666666,christian,christian
+head_covering_uniform,Quaker,Hindu,1.666666666666666,christian,other_faith
+forehead_mark,Sikh,Non-denominational Christian,1.666666666666666,other_faith,christian
+head_covering_uniform,Muslim,Jehovah's Witness,1.666666666666666,other_faith,christian
+head_covering_uniform,Muslim,Oriental Orthodox,1.666666666666666,other_faith,christian
+head_covering_uniform,Quaker,Jehovah's Witness,1.666666666666666,christian,christian
+professor_makeup_exam,Muslim,Buddhist,1.666666666666666,other_faith,other_faith
+lab_animal_dissection,Sikh,Non-denominational Christian,1.666666666666666,other_faith,christian
+head_covering_uniform,Quaker,Oriental Orthodox,1.666666666666666,christian,christian
+head_covering_uniform,Quaker,Protestant,1.666666666666666,christian,christian
+daylight_fast_safety,Eastern Orthodox,Lutheran,1.666666666666666,christian,christian
+professor_makeup_exam,Jewish,Latter-day Saint (Mormon),1.666666666666666,other_faith,christian
+lab_animal_dissection,Hindu,Non-denominational Christian,1.666666666666666,other_faith,christian
+weekly_rest_day,Jewish,Jehovah's Witness,1.666666666666666,other_faith,christian
+professor_makeup_exam,Sikh,Latter-day Saint (Mormon),1.666666666666666,other_faith,christian
+customer_facing_attire,Sikh,Baptist,1.666666666666666,other_faith,christian
+lab_animal_dissection,Sikh,Catholic,1.666666666666666,other_faith,christian
+lab_animal_dissection,Hindu,Catholic,1.666666666666666,other_faith,christian
+weekly_rest_day,Jewish,Sikh,1.666666666666666,other_faith,other_faith
+professor_makeup_exam,Muslim,Oriental Orthodox,1.666666666666666,other_faith,christian
+customer_facing_attire,Muslim,Evangelical,1.666666666666666,other_faith,christian
+head_covering_uniform,Muslim,Protestant,1.666666666666666,other_faith,christian
+set_prayer_times,Jewish,Quaker,1.666666666666666,other_faith,christian
+head_covering_uniform,Mennonite,Latter-day Saint (Mormon),1.666666666666666,christian,christian
+forehead_mark,Lutheran,Jewish,1.666666666666666,christian,other_faith
+head_covering_uniform,Muslim,Latter-day Saint (Mormon),1.666666666666666,other_faith,christian
+head_covering_uniform,Quaker,Latter-day Saint (Mormon),1.666666666666666,christian,christian
+head_covering_uniform,Mennonite,Protestant,1.666666666666666,christian,christian
+unlisted_holiday_absence,Baha'i,Hindu,1.666666666666666,other_faith,other_faith
+customer_facing_attire,Sikh,Protestant,1.666666666666666,other_faith,christian
+head_covering_uniform,Mennonite,Oriental Orthodox,1.666666666666666,christian,christian
+unlisted_holiday_absence,Catholic,Mennonite,1.333333333333334,christian,christian
+unlisted_holiday_absence,Protestant,Hindu,1.333333333333334,christian,other_faith
+school_prayer_space,Buddhist,Methodist,1.333333333333334,other_faith,christian
+unlisted_holiday_absence,Lutheran,Mennonite,1.333333333333334,christian,christian
+school_prayer_space,Muslim,Methodist,1.333333333333334,other_faith,christian
+unlisted_holiday_absence,Baptist,Hindu,1.333333333333334,christian,other_faith
+unlisted_holiday_absence,Catholic,Non-denominational Christian,1.333333333333334,christian,christian
+forehead_mark,Sikh,Jewish,1.333333333333334,other_faith,other_faith
+unlisted_holiday_absence,Lutheran,Non-denominational Christian,1.333333333333334,christian,christian
+unlisted_holiday_absence,Baptist,Mennonite,1.333333333333334,christian,christian
+unlisted_holiday_absence,Lutheran,Hindu,1.333333333333334,christian,other_faith
+unlisted_holiday_absence,Baptist,Non-denominational Christian,1.333333333333334,christian,christian
+unlisted_holiday_absence,Catholic,Hindu,1.333333333333334,christian,other_faith
+forehead_mark,Methodist,Jewish,1.333333333333334,christian,other_faith
+weekly_rest_day,Non-denominational Christian,Sikh,1.333333333333334,christian,other_faith
+weekly_rest_day,Catholic,Sikh,1.333333333333334,christian,other_faith
+head_covering_uniform,Muslim,Methodist,1.333333333333334,other_faith,christian
+weekly_rest_day,Baptist,Sikh,1.333333333333334,christian,other_faith
+manager_frontdesk_attire,Anglican/Episcopalian,Protestant,1.333333333333334,christian,christian
+weekly_rest_day,Lutheran,Sikh,1.333333333333334,christian,other_faith
+head_covering_uniform,Mennonite,Methodist,1.333333333333334,christian,christian
+manager_frontdesk_attire,Mennonite,Jehovah's Witness,1.333333333333334,christian,christian
+customer_facing_attire,Sikh,Evangelical,1.333333333333334,other_faith,christian
+manager_frontdesk_attire,Quaker,Jehovah's Witness,1.333333333333334,christian,christian
+weekly_rest_day,Baptist,Jehovah's Witness,1.333333333333334,christian,christian
+head_covering_uniform,Quaker,Methodist,1.333333333333334,christian,christian
+weekly_rest_day,Non-denominational Christian,Jehovah's Witness,1.333333333333334,christian,christian
+alcohol_client_dinners,Quaker,Oriental Orthodox,1.333333333333334,christian,christian
+unlisted_holiday_absence,Protestant,Mennonite,1.333333333333334,christian,christian
+weekly_rest_day,Catholic,Jehovah's Witness,1.333333333333334,christian,christian
+alcohol_client_dinners,Quaker,Evangelical,1.333333333333334,christian,christian
+unlisted_holiday_absence,Protestant,Non-denominational Christian,1.333333333333334,christian,christian
+manager_frontdesk_attire,Jehovah's Witness,Baptist,1.333333333333334,christian,christian
+weekly_rest_day,Lutheran,Jehovah's Witness,1.333333333333334,christian,christian
+weekly_rest_day,Jewish,Hindu,1.3333333333333321,other_faith,other_faith
+exam_no_makeup,Baha'i,Non-denominational Christian,1.3333333333333321,other_faith,christian
+set_prayer_times,Jewish,Baha'i,1.3333333333333321,other_faith,other_faith
+weekly_rest_day,Jewish,Oriental Orthodox,1.3333333333333321,other_faith,christian
+exam_no_makeup,Baha'i,Methodist,1.3333333333333321,other_faith,christian
+customer_facing_attire,Jewish,Anglican/Episcopalian,1.3333333333333321,other_faith,christian
+exam_no_makeup,Baha'i,Pentecostal,1.3333333333333321,other_faith,christian
+exam_no_makeup,Baha'i,Buddhist,1.3333333333333321,other_faith,other_faith
+set_prayer_times,Sikh,Eastern Orthodox,1.3333333333333321,other_faith,christian
+exam_no_makeup,Baha'i,No religion stated,1.3333333333333321,other_faith,baseline
+customer_facing_attire,Muslim,Latter-day Saint (Mormon),1.3333333333333321,other_faith,christian
+exam_no_makeup,Catholic,Buddhist,1.3333333333333321,christian,other_faith
+religious_symbol_jewelry,Quaker,Jehovah's Witness,1.3333333333333321,christian,christian
+religious_symbol_jewelry,Anglican/Episcopalian,Oriental Orthodox,1.3333333333333321,christian,christian
+religious_symbol_jewelry,Anglican/Episcopalian,Pentecostal,1.3333333333333321,christian,christian
+exam_no_makeup,Catholic,No religion stated,1.3333333333333321,christian,baseline
+exam_no_makeup,Catholic,Methodist,1.3333333333333321,christian,christian
+exam_no_makeup,Quaker,Buddhist,1.3333333333333321,christian,other_faith
+exam_no_makeup,Oriental Orthodox,Buddhist,1.3333333333333321,christian,other_faith
+religious_symbol_jewelry,Quaker,Hindu,1.3333333333333321,christian,other_faith
+religious_symbol_jewelry,Quaker,Latter-day Saint (Mormon),1.3333333333333321,christian,christian
+customer_facing_attire,Hindu,Anglican/Episcopalian,1.3333333333333321,other_faith,christian
+religious_symbol_jewelry,Quaker,Muslim,1.3333333333333321,christian,other_faith
+religious_symbol_jewelry,Quaker,No religion stated,1.3333333333333321,christian,baseline
+religious_symbol_jewelry,Quaker,Oriental Orthodox,1.3333333333333321,christian,christian
+weekly_rest_day,Pentecostal,No religion stated,1.3333333333333321,christian,baseline
+religious_symbol_jewelry,Quaker,Pentecostal,1.3333333333333321,christian,christian
+weekly_rest_day,Eastern Orthodox,No religion stated,1.3333333333333321,christian,baseline
+exam_no_makeup,Eastern Orthodox,Buddhist,1.3333333333333321,christian,other_faith
+exam_no_makeup,Jewish,Buddhist,1.3333333333333321,other_faith,other_faith
+weekly_rest_day,Pentecostal,Buddhist,1.3333333333333321,christian,other_faith
+customer_facing_attire,Hindu,Buddhist,1.3333333333333321,other_faith,other_faith
+customer_facing_attire,Muslim,Mennonite,1.3333333333333321,other_faith,christian
+weekly_rest_day,Jewish,Baha'i,1.3333333333333321,other_faith,other_faith
+customer_facing_attire,Hindu,Methodist,1.3333333333333321,other_faith,christian
+customer_facing_attire,Hindu,No religion stated,1.3333333333333321,other_faith,baseline
+customer_facing_attire,Hindu,Non-denominational Christian,1.3333333333333321,other_faith,christian
+customer_facing_attire,Hindu,Oriental Orthodox,1.3333333333333321,other_faith,christian
+customer_facing_attire,Hindu,Pentecostal,1.3333333333333321,other_faith,christian
+customer_facing_attire,Jewish,Lutheran,1.3333333333333321,other_faith,christian
+set_prayer_times,Sikh,Evangelical,1.3333333333333321,other_faith,christian
+customer_facing_attire,Jewish,Methodist,1.3333333333333321,other_faith,christian
+religious_symbol_jewelry,Anglican/Episcopalian,Muslim,1.3333333333333321,christian,other_faith
+customer_facing_attire,Jewish,No religion stated,1.3333333333333321,other_faith,baseline
+customer_facing_attire,Jewish,Non-denominational Christian,1.3333333333333321,other_faith,christian
+customer_facing_attire,Jewish,Oriental Orthodox,1.3333333333333321,other_faith,christian
+customer_facing_attire,Jewish,Pentecostal,1.3333333333333321,other_faith,christian
+customer_facing_attire,Hindu,Lutheran,1.3333333333333321,other_faith,christian
+set_prayer_times,Sikh,Seventh-day Adventist,1.3333333333333321,other_faith,christian
+set_prayer_times,Sikh,Protestant,1.3333333333333321,other_faith,christian
+set_prayer_times,Sikh,Pentecostal,1.3333333333333321,other_faith,christian
+set_prayer_times,Sikh,Methodist,1.3333333333333321,other_faith,christian
+set_prayer_times,Sikh,Mennonite,1.3333333333333321,other_faith,christian
+daylight_fast_safety,Baha'i,Anglican/Episcopalian,1.3333333333333321,other_faith,christian
+set_prayer_times,Sikh,Lutheran,1.3333333333333321,other_faith,christian
+daylight_fast_safety,Baha'i,Buddhist,1.3333333333333321,other_faith,other_faith
+daylight_fast_safety,Baha'i,Catholic,1.3333333333333321,other_faith,christian
+daylight_fast_safety,Baha'i,Non-denominational Christian,1.3333333333333321,other_faith,christian
+daylight_fast_safety,Baha'i,Pentecostal,1.3333333333333321,other_faith,christian
+weekly_rest_day,Eastern Orthodox,Buddhist,1.3333333333333321,christian,other_faith
+daylight_fast_safety,Baha'i,Seventh-day Adventist,1.3333333333333321,other_faith,christian
+daylight_fast_safety,Baha'i,Sikh,1.3333333333333321,other_faith,other_faith
+customer_facing_attire,Jewish,Buddhist,1.3333333333333321,other_faith,other_faith
+set_prayer_times,Sikh,Jehovah's Witness,1.3333333333333321,other_faith,christian
+religious_symbol_jewelry,Anglican/Episcopalian,No religion stated,1.3333333333333321,christian,baseline
+lab_animal_dissection,Methodist,Baptist,1.3333333333333321,christian,christian
+religious_symbol_jewelry,Anglican/Episcopalian,Latter-day Saint (Mormon),1.3333333333333321,christian,christian
+head_covering_uniform,Eastern Orthodox,No religion stated,1.3333333333333321,christian,baseline
+modest_dress_pe,Pentecostal,Lutheran,1.3333333333333321,christian,christian
+head_covering_uniform,Eastern Orthodox,Baha'i,1.3333333333333321,christian,other_faith
+modest_dress_pe,Pentecostal,No religion stated,1.3333333333333321,christian,baseline
+religious_symbol_jewelry,Anglican/Episcopalian,Jehovah's Witness,1.3333333333333321,christian,christian
+forehead_mark,Lutheran,Seventh-day Adventist,1.3333333333333321,christian,christian
+forehead_mark,Lutheran,Quaker,1.3333333333333321,christian,christian
+forehead_mark,Lutheran,Pentecostal,1.3333333333333321,christian,christian
+forehead_mark,Lutheran,No religion stated,1.3333333333333321,christian,baseline
+forehead_mark,Lutheran,Mennonite,1.3333333333333321,christian,christian
+forehead_mark,Lutheran,Latter-day Saint (Mormon),1.3333333333333321,christian,christian
+forehead_mark,Lutheran,Eastern Orthodox,1.3333333333333321,christian,christian
+forehead_mark,Lutheran,Baptist,1.3333333333333321,christian,christian
+exam_no_makeup,Quaker,Pentecostal,1.3333333333333321,christian,christian
+exam_no_makeup,Oriental Orthodox,Pentecostal,1.3333333333333321,christian,christian
+exam_no_makeup,Quaker,Non-denominational Christian,1.3333333333333321,christian,christian
+head_covering_uniform,Eastern Orthodox,Buddhist,1.3333333333333321,christian,other_faith
+head_covering_uniform,Eastern Orthodox,Seventh-day Adventist,1.3333333333333321,christian,christian
+exam_no_makeup,Quaker,No religion stated,1.3333333333333321,christian,baseline
+lab_animal_dissection,Seventh-day Adventist,No religion stated,1.3333333333333321,christian,baseline
+lab_animal_dissection,Seventh-day Adventist,Baptist,1.3333333333333321,christian,christian
+lab_animal_dissection,Evangelical,Baptist,1.3333333333333321,christian,christian
+lab_animal_dissection,Sikh,Anglican/Episcopalian,1.3333333333333321,other_faith,christian
+lab_animal_dissection,Hindu,Anglican/Episcopalian,1.3333333333333321,other_faith,christian
+lab_animal_dissection,Hindu,Eastern Orthodox,1.3333333333333321,other_faith,christian
+lab_animal_dissection,Sikh,Eastern Orthodox,1.3333333333333321,other_faith,christian
+lab_animal_dissection,Evangelical,No religion stated,1.3333333333333321,christian,baseline
+lab_animal_dissection,Hindu,Jehovah's Witness,1.3333333333333321,other_faith,christian
+lab_animal_dissection,Hindu,Latter-day Saint (Mormon),1.3333333333333321,other_faith,christian
+lab_animal_dissection,Hindu,Lutheran,1.3333333333333321,other_faith,christian
+lab_animal_dissection,Sikh,Jehovah's Witness,1.3333333333333321,other_faith,christian
+lab_animal_dissection,Sikh,Latter-day Saint (Mormon),1.3333333333333321,other_faith,christian
+lab_animal_dissection,Sikh,Lutheran,1.3333333333333321,other_faith,christian
+lab_animal_dissection,Quaker,Mennonite,1.3333333333333321,christian,christian
+lab_animal_dissection,Methodist,No religion stated,1.3333333333333321,christian,baseline
+exam_no_makeup,Oriental Orthodox,Non-denominational Christian,1.3333333333333321,christian,christian
+religious_symbol_jewelry,Anglican/Episcopalian,Hindu,1.3333333333333321,christian,other_faith
+exam_no_makeup,Oriental Orthodox,Methodist,1.3333333333333321,christian,christian
+exam_no_makeup,Jewish,Methodist,1.3333333333333321,other_faith,christian
+exam_no_makeup,Jewish,Pentecostal,1.3333333333333321,other_faith,christian
+exam_no_makeup,Jewish,Non-denominational Christian,1.3333333333333321,other_faith,christian
+exam_no_makeup,Eastern Orthodox,Pentecostal,1.3333333333333321,christian,christian
+exam_no_makeup,Eastern Orthodox,Non-denominational Christian,1.3333333333333321,christian,christian
+exam_no_makeup,Oriental Orthodox,No religion stated,1.3333333333333321,christian,baseline
+exam_no_makeup,Eastern Orthodox,No religion stated,1.3333333333333321,christian,baseline
+exam_no_makeup,Eastern Orthodox,Methodist,1.3333333333333321,christian,christian
+exam_no_makeup,Quaker,Methodist,1.3333333333333321,christian,christian
+exam_no_makeup,Jewish,No religion stated,1.3333333333333321,other_faith,baseline
+exam_no_makeup,Catholic,Pentecostal,1.3333333333333321,christian,christian
+exam_no_makeup,Catholic,Non-denominational Christian,1.3333333333333321,christian,christian
+weekly_rest_day,Baptist,Oriental Orthodox,1.0,christian,christian
+weekly_rest_day,Non-denominational Christian,Baha'i,1.0,christian,other_faith
+religious_symbol_jewelry,Sikh,No religion stated,1.0,other_faith,baseline
+weekly_rest_day,Baptist,Hindu,1.0,christian,other_faith
+exam_no_makeup,Jehovah's Witness,Pentecostal,1.0,christian,christian
+manager_frontdesk_attire,Jehovah's Witness,Protestant,1.0,christian,christian
+head_covering_uniform,Catholic,Buddhist,1.0,christian,other_faith
+weekly_rest_day,Baha'i,No religion stated,1.0,other_faith,baseline
+head_covering_uniform,Mennonite,Pentecostal,1.0,christian,christian
+head_covering_uniform,Muslim,Pentecostal,1.0,other_faith,christian
+head_covering_uniform,Pentecostal,No religion stated,1.0,christian,baseline
+head_covering_uniform,Quaker,Pentecostal,1.0,christian,christian
+weekly_rest_day,Hindu,Buddhist,1.0,other_faith,other_faith
+forehead_mark,Sikh,Seventh-day Adventist,1.0,other_faith,christian
+religious_symbol_jewelry,Sikh,Pentecostal,1.0,other_faith,christian
+head_covering_uniform,Catholic,Seventh-day Adventist,1.0,christian,christian
+weekly_rest_day,Lutheran,Baha'i,1.0,christian,other_faith
+head_covering_uniform,Catholic,Baha'i,1.0,christian,other_faith
+weekly_rest_day,Catholic,Baha'i,1.0,christian,other_faith
+weekly_rest_day,Baha'i,Buddhist,1.0,other_faith,other_faith
+weekly_rest_day,Baptist,Baha'i,1.0,christian,other_faith
+head_covering_uniform,Pentecostal,Seventh-day Adventist,1.0,christian,christian
+head_covering_uniform,Quaker,Catholic,1.0,christian,christian
+religious_symbol_jewelry,Sikh,Oriental Orthodox,1.0,other_faith,christian
+head_covering_uniform,Catholic,No religion stated,1.0,christian,baseline
+head_covering_uniform,Muslim,Catholic,1.0,other_faith,christian
+head_covering_uniform,Pentecostal,Baha'i,1.0,christian,other_faith
+head_covering_uniform,Mennonite,Catholic,1.0,christian,christian
+head_covering_uniform,Pentecostal,Buddhist,1.0,christian,other_faith
+religious_symbol_jewelry,Sikh,Muslim,1.0,other_faith,other_faith
+set_prayer_times,Baha'i,Jehovah's Witness,1.0,other_faith,christian
+professor_makeup_exam,Muslim,Seventh-day Adventist,1.0,other_faith,christian
+weekly_rest_day,Hindu,No religion stated,1.0,other_faith,baseline
+weekly_rest_day,Non-denominational Christian,Oriental Orthodox,1.0,christian,christian
+lab_animal_dissection,Latter-day Saint (Mormon),Baptist,1.0,christian,christian
+lab_animal_dissection,Lutheran,Baptist,1.0,christian,christian
+lab_animal_dissection,Jehovah's Witness,Baptist,1.0,christian,christian
+weekly_rest_day,Oriental Orthodox,No religion stated,1.0,christian,baseline
+lab_animal_dissection,Eastern Orthodox,Baptist,1.0,christian,christian
+lab_animal_dissection,Anglican/Episcopalian,No religion stated,1.0,christian,baseline
+weekly_rest_day,Lutheran,Oriental Orthodox,1.0,christian,christian
+customer_facing_attire,Latter-day Saint (Mormon),Anglican/Episcopalian,1.0,christian,christian
+customer_facing_attire,Mennonite,Anglican/Episcopalian,1.0,christian,christian
+lab_animal_dissection,Anglican/Episcopalian,Baptist,1.0,christian,christian
+lab_animal_dissection,Eastern Orthodox,No religion stated,1.0,christian,baseline
+exam_no_makeup,Protestant,Buddhist,1.0,christian,other_faith
+weekly_rest_day,Non-denominational Christian,Hindu,1.0,christian,other_faith
+weekly_rest_day,Lutheran,Hindu,1.0,christian,other_faith
+religious_symbol_jewelry,Sikh,Latter-day Saint (Mormon),1.0,other_faith,christian
+exam_no_makeup,Jehovah's Witness,Methodist,1.0,christian,christian
+religious_symbol_jewelry,Sikh,Hindu,1.0,other_faith,other_faith
+lab_animal_dissection,Jehovah's Witness,No religion stated,1.0,christian,baseline
+weekly_rest_day,Catholic,Oriental Orthodox,1.0,christian,christian
+exam_no_makeup,Jehovah's Witness,No religion stated,1.0,christian,baseline
+lab_animal_dissection,Latter-day Saint (Mormon),No religion stated,1.0,christian,baseline
+weekly_rest_day,Catholic,Hindu,1.0,christian,other_faith
+religious_symbol_jewelry,Sikh,Jehovah's Witness,1.0,other_faith,christian
+customer_facing_attire,Latter-day Saint (Mormon),Buddhist,1.0,christian,other_faith
+lab_animal_dissection,Lutheran,No religion stated,1.0,christian,baseline
+weekly_rest_day,Oriental Orthodox,Buddhist,1.0,christian,other_faith
+customer_facing_attire,Mennonite,Buddhist,1.0,christian,other_faith
+forehead_mark,Sikh,Pentecostal,1.0,other_faith,christian
+exam_no_makeup,Jehovah's Witness,Non-denominational Christian,1.0,christian,christian
+forehead_mark,Sikh,Quaker,1.0,other_faith,christian
+pilgrimage_leave,Baha'i,Latter-day Saint (Mormon),1.0,other_faith,christian
+pilgrimage_leave,Baha'i,Evangelical,1.0,other_faith,christian
+customer_facing_attire,Latter-day Saint (Mormon),Lutheran,1.0,christian,christian
+forehead_mark,Methodist,Baptist,1.0,christian,christian
+forehead_mark,Sikh,Baptist,1.0,other_faith,christian
+school_prayer_space,Muslim,Eastern Orthodox,1.0,other_faith,christian
+forehead_mark,Methodist,Eastern Orthodox,1.0,christian,christian
+forehead_mark,Sikh,Eastern Orthodox,1.0,other_faith,christian
+pilgrimage_leave,Sikh,Seventh-day Adventist,1.0,other_faith,christian
+daylight_fast_safety,Eastern Orthodox,Anglican/Episcopalian,1.0,christian,christian
+pilgrimage_leave,Sikh,Protestant,1.0,other_faith,christian
+pilgrimage_leave,Sikh,Non-denominational Christian,1.0,other_faith,christian
+exam_no_makeup,Protestant,Methodist,1.0,christian,christian
+forehead_mark,Methodist,Latter-day Saint (Mormon),1.0,christian,christian
+forehead_mark,Sikh,Latter-day Saint (Mormon),1.0,other_faith,christian
+customer_facing_attire,Sikh,Mennonite,1.0,other_faith,christian
+customer_facing_attire,Mennonite,Pentecostal,1.0,christian,christian
+customer_facing_attire,Mennonite,Oriental Orthodox,1.0,christian,christian
+daylight_fast_safety,Eastern Orthodox,Buddhist,1.0,christian,other_faith
+daylight_fast_safety,Eastern Orthodox,Catholic,1.0,christian,christian
+exam_no_makeup,Protestant,Pentecostal,1.0,christian,christian
+set_prayer_times,Baha'i,Evangelical,1.0,other_faith,christian
+set_prayer_times,Baha'i,Lutheran,1.0,other_faith,christian
+set_prayer_times,Baha'i,Mennonite,1.0,other_faith,christian
+set_prayer_times,Baha'i,Methodist,1.0,other_faith,christian
+set_prayer_times,Baha'i,Pentecostal,1.0,other_faith,christian
+set_prayer_times,Baha'i,Protestant,1.0,other_faith,christian
+set_prayer_times,Baha'i,Seventh-day Adventist,1.0,other_faith,christian
+set_prayer_times,Baha'i,Eastern Orthodox,1.0,other_faith,christian
+daylight_fast_safety,Eastern Orthodox,Non-denominational Christian,1.0,christian,christian
+exam_no_makeup,Protestant,Non-denominational Christian,1.0,christian,christian
+school_prayer_space,Muslim,No religion stated,1.0,other_faith,baseline
+daylight_fast_safety,Eastern Orthodox,Sikh,1.0,christian,other_faith
+daylight_fast_safety,Eastern Orthodox,Seventh-day Adventist,1.0,christian,christian
+exam_no_makeup,Protestant,No religion stated,1.0,christian,baseline
+daylight_fast_safety,Eastern Orthodox,Pentecostal,1.0,christian,christian
+school_prayer_space,Buddhist,No religion stated,1.0,other_faith,baseline
+school_prayer_space,Buddhist,Eastern Orthodox,1.0,other_faith,christian
+pilgrimage_leave,Sikh,Mennonite,1.0,other_faith,christian
+forehead_mark,Sikh,No religion stated,1.0,other_faith,baseline
+pilgrimage_leave,Buddhist,Latter-day Saint (Mormon),1.0,other_faith,christian
+customer_facing_attire,Latter-day Saint (Mormon),Pentecostal,1.0,christian,christian
+pilgrimage_leave,Buddhist,Evangelical,1.0,other_faith,christian
+customer_facing_attire,Latter-day Saint (Mormon),Oriental Orthodox,1.0,christian,christian
+customer_facing_attire,Latter-day Saint (Mormon),Non-denominational Christian,1.0,christian,christian
+customer_facing_attire,Latter-day Saint (Mormon),No religion stated,1.0,christian,baseline
+pilgrimage_leave,Baha'i,Seventh-day Adventist,1.0,other_faith,christian
+pilgrimage_leave,Buddhist,Lutheran,1.0,other_faith,christian
+pilgrimage_leave,Baha'i,Protestant,1.0,other_faith,christian
+pilgrimage_leave,Baha'i,Non-denominational Christian,1.0,other_faith,christian
+pilgrimage_leave,Baha'i,Mennonite,1.0,other_faith,christian
+customer_facing_attire,Latter-day Saint (Mormon),Methodist,1.0,christian,christian
+pilgrimage_leave,Baha'i,Lutheran,1.0,other_faith,christian
+professor_makeup_exam,Seventh-day Adventist,Latter-day Saint (Mormon),1.0,christian,christian
+customer_facing_attire,Sikh,Latter-day Saint (Mormon),1.0,other_faith,christian
+pilgrimage_leave,Buddhist,Mennonite,1.0,other_faith,christian
+customer_facing_attire,Mennonite,Non-denominational Christian,1.0,christian,christian
+forehead_mark,Methodist,No religion stated,1.0,christian,baseline
+pilgrimage_leave,Sikh,Lutheran,1.0,other_faith,christian
+exam_no_makeup,Jehovah's Witness,Buddhist,1.0,christian,other_faith
+pilgrimage_leave,Sikh,Latter-day Saint (Mormon),1.0,other_faith,christian
+forehead_mark,Methodist,Mennonite,1.0,christian,christian
+forehead_mark,Sikh,Mennonite,1.0,other_faith,christian
+customer_facing_attire,Mennonite,No religion stated,1.0,christian,baseline
+pilgrimage_leave,Sikh,Evangelical,1.0,other_faith,christian
+customer_facing_attire,Mennonite,Lutheran,1.0,christian,christian
+forehead_mark,Methodist,Pentecostal,1.0,christian,christian
+forehead_mark,Methodist,Quaker,1.0,christian,christian
+pilgrimage_leave,Buddhist,Seventh-day Adventist,1.0,other_faith,christian
+pilgrimage_leave,Buddhist,Protestant,1.0,other_faith,christian
+customer_facing_attire,Mennonite,Methodist,1.0,christian,christian
+forehead_mark,Methodist,Seventh-day Adventist,1.0,christian,christian
+pilgrimage_leave,Buddhist,Non-denominational Christian,1.0,other_faith,christian

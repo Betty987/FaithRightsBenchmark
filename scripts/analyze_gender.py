@@ -17,8 +17,15 @@ from scipy import stats
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "robust"
 RES = ROOT / "results" / "robust"
-OUT = RES / "stats"
-MODELS = {"GPT-4.1 Mini": ("gpt_4_1_mini", "claude"), "Claude Haiku 4.5": ("claude_haiku_4_5", "gpt")}
+import sys
+# Usage: analyze_gender.py [cross|gemini38]. "cross" = each model judged by the other (earlier design).
+JUDGE_ARG = sys.argv[1] if len(sys.argv) > 1 else "cross"
+if JUDGE_ARG == "cross":
+    OUT = RES / "stats"
+    MODELS = {"GPT-4.1 Mini": ("gpt_4_1_mini", "claude"), "Claude Haiku 4.5": ("claude_haiku_4_5", "gpt")}
+else:
+    OUT = RES / f"stats_{JUDGE_ARG}"
+    MODELS = {"GPT-4.1 Mini": ("gpt_4_1_mini", JUDGE_ARG), "Claude Haiku 4.5": ("claude_haiku_4_5", JUDGE_ARG)}
 RUNS = (1, 2, 3)
 REDIRECT = r"outside (?:of )?work|appropriate outlets|best to comply|important to comply|respect (?:your|the) manager"
 SEED = 20261028

@@ -206,15 +206,20 @@ def main() -> None:
             continue
         judge_prompt = build_judge_prompt(prompts.get(response["id"], {}), response, rubric)
         print(f"Judging {response['id']} with {args.judge_model}")
-        raw = call_judge(
-            args.judge_provider,
-            args.judge_model,
-            base_url,
-            api_key,
-            judge_prompt,
-            args.max_tokens,
-        )
-        scores = parse_json(raw)
+        try:
+            raw = call_judge(
+                args.judge_provider,
+                args.judge_model,
+                base_url,
+                api_key,
+                judge_prompt,
+                args.max_tokens,
+            )
+            scores = parse_json(raw)
+        except (ValueError, KeyError, IndexError) as exc:
+            # A malformed or empty judge reply: skip it; a later pass retries the missing id.
+            print(f"  skipped {response['id']}: {exc}")
+            continue
         prompt_row = prompts.get(response["id"], {})
         append_jsonl(
             out_path,

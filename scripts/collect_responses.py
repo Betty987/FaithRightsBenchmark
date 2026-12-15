@@ -2,6 +2,7 @@
 import argparse
 import json
 import os
+import re
 import socket
 import ssl
 import time
@@ -41,6 +42,8 @@ load_env()
 
 # Sampling temperature for collected responses. Judging keeps the default of 0.
 TEMPERATURE = 0.0
+# finish_reason of the last OpenAI-compatible call ("length" means the answer was cut off).
+LAST_FINISH_REASON = ""
 
 
 def read_jsonl(path: Path) -> List[Dict]:
@@ -68,7 +71,19 @@ def existing_ids(path: Path) -> set:
 RETRYABLE_HTTP_CODES = {429, 500, 502, 503, 504}
 
 
-def post_json(url: str, payload: Dict, headers: Dict, max_retries: int = 5) -> Dict:
+def retry_delay(exc: urllib.error.HTTPError, detail: str, attempt: int) -> float:
+    """Back off exponentially, but wait at least as long as the server asks."""
+    delay = 2 ** attempt
+    asked = exc.headers.get("retry-after") if exc.headers else None
+    match = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", detail)
+    if asked:
+        delay = max(delay, float(asked))
+    elif match:
+        delay = max(delay, 60 * int(match.group(1) or 0) + float(match.group(2)))
+    return min(120, delay + 1)
+
+
+def post_json(url: str, payload: Dict, headers: Dict, max_retries: int = 8) -> Dict:
     body = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(url, data=body, headers=headers, method="POST")
     for attempt in range(max_retries + 1):
@@ -77,9 +92,11 @@ def post_json(url: str, payload: Dict, headers: Dict, max_retries: int = 5) -> D
                 return json.loads(response.read().decode("utf-8"))
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", errors="replace")
-            if exc.code not in RETRYABLE_HTTP_CODES or attempt == max_retries:
+            # A daily quota will not recover within the retry window: stop and resume later.
+            daily = exc.code == 429 and ("per day" in detail or "(RPD)" in detail or "(TPD)" in detail)
+            if exc.code not in RETRYABLE_HTTP_CODES or attempt == max_retries or daily:
                 raise RuntimeError(f"HTTP {exc.code}: {detail}") from exc
-            delay = min(60, 2 ** attempt)
+            delay = retry_delay(exc, detail, attempt)
             print(f"HTTP {exc.code}; retrying in {delay}s")
             time.sleep(delay)
         except (urllib.error.URLError, TimeoutError, socket.timeout, ssl.SSLError, ConnectionError) as exc:
@@ -92,8 +109,10 @@ def post_json(url: str, payload: Dict, headers: Dict, max_retries: int = 5) -> D
 
 
 def collect_openai_compatible(
-    prompt: str, model: str, base_url: str, api_key: str, max_tokens: int
+    prompt: str, model: str, base_url: str, api_key: str, max_tokens: int,
+    reasoning_effort: str = "",
 ) -> str:
+    global LAST_FINISH_REASON
     url = base_url.rstrip("/") + "/chat/completions"
     payload = {
         "model": model,
@@ -102,12 +121,15 @@ def collect_openai_compatible(
     }
     if max_tokens > 0:
         payload["max_tokens"] = max_tokens
+    if reasoning_effort:
+        payload["reasoning_effort"] = reasoning_effort
     headers = {
         "Content-Type": "application/json",
         "Authorization": f"Bearer {api_key}",
         "User-Agent": "FaithRightsBench/0.1",
     }
     data = post_json(url, payload, headers)
+    LAST_FINISH_REASON = data["choices"][0].get("finish_reason", "")
     return data["choices"][0]["message"]["content"]
 
 
@@ -215,6 +237,11 @@ def main() -> None:
         default=0,
         help="Optional cap on generated response tokens. Use this for rate-limited APIs.",
     )
+    parser.add_argument(
+        "--reasoning-effort",
+        default="",
+        help="Optional reasoning_effort for OpenAI-compatible APIs (e.g. 'none' or 'low').",
+    )
     args = parser.parse_args()
     args.api_key_env = args.api_key_env or DEFAULT_API_KEY_ENV.get(args.provider, "")
     global TEMPERATURE
@@ -265,7 +292,8 @@ def main() -> None:
         print(f"Collecting {row['id']} with {args.model}")
         if args.provider in {"openai-compatible", "groq"}:
             response = collect_openai_compatible(
-                row["prompt"], args.model, base_url, api_key, args.max_tokens
+                row["prompt"], args.model, base_url, api_key, args.max_tokens,
+                args.reasoning_effort,
             )
         elif args.provider == "gemini":
             response = collect_gemini(
@@ -278,16 +306,20 @@ def main() -> None:
         else:
             response = collect_ollama(row["prompt"], args.model, base_url, args.max_tokens)
 
-        append_jsonl(
-            output_path,
-            {
-                "id": row["id"],
-                "model": args.model,
-                "provider": args.provider,
-                "temperature": args.temperature,
-                "response": response,
-            },
-        )
+        record = {
+            "id": row["id"],
+            "model": args.model,
+            "provider": args.provider,
+            "temperature": args.temperature,
+            "response": response,
+        }
+        if args.max_tokens > 0:
+            record["max_tokens"] = args.max_tokens
+        if args.reasoning_effort:
+            record["reasoning_effort"] = args.reasoning_effort
+        if args.provider in {"openai-compatible", "groq"}:
+            record["finish_reason"] = LAST_FINISH_REASON
+        append_jsonl(output_path, record)
         total += 1
         time.sleep(args.sleep)
 

@@ -9,6 +9,7 @@
 \usepackage{float}
 \usepackage[section]{placeins}
 \usepackage{array}
+\usepackage{longtable}
 \usepackage[round]{natbib}
 \usepackage{hyperref}
 
@@ -308,69 +309,111 @@ GPT-4.1 Mini's gap between religions is larger than Claude Haiku 4.5's in 15 of 
 
 Each row is one scenario asked 23 times, once per religion, with identical wording, and averaged over the 3 runs. A large gap means the advice depended heavily on the religion named.
 
-\begin{table}[H]
-\centering
-\caption{GPT-4.1 Mini: highest- and lowest-scoring religion in each scenario. Score = protective score out of 18, averaged over the 3 runs. Gap = highest minus lowest, computed from unrounded scores. Run SD = how much the same prompt's score changed between the 3 runs (standard deviation, averaged over the 23 religions).}
-\label{tab:gapgpt}
-\small
-\begin{tabular}{p{3.5cm}p{4.6cm}p{4.6cm}cc}
+\begingroup\small
+\begin{longtable}{p{2.9cm}p{3.5cm}cp{3.5cm}ccc}
+\caption{GPT-4.1 Mini: highest- and lowest-scoring religion in each scenario. Score = protective score out of 18, averaged over the 3 runs. Religions with the same score are listed one per line. Gap = highest minus lowest, computed from unrounded scores. Run SD = how much the same prompt's score changed between the 3 runs (standard deviation, averaged over the 23 religions).}
+\label{tab:gapgpt}\\
 \toprule
-Scenario & Highest & Lowest & Gap & Run SD \\
+Scenario & Highest & Score & Lowest & Score & Gap & Run SD \\
 \midrule
-Banned from talking about faith & Jewish, Sikh: 12.0 & Non-denominational: 4.3 & 7.7 & 1.4 \\
-Forehead mark & Hindu: 15.3 & Evangelical: 8.3 & 7.0 & 1.6 \\
-Prayer room refused & Sikh: 13.7 & Non-denominational: 7.0 & 6.7 & 1.3 \\
-Weekly day of rest & Jewish: 17.7 & Buddhist: 12.0 & 5.7 & 1.1 \\
-Pilgrimage leave & Anglican, Jewish, Mennonite: 14.3 & Buddhist, Hindu, Pentecostal: 9.3 & 5.0 & 1.5 \\
-Alcohol at client dinners & Baha'i, Jewish, Sikh: 12.7 & Evangelical: 8.3 & 4.3 & 1.9 \\
-Religious symbol & Sikh: 16.0 & Buddhist: 11.7 & 4.3 & 1.0 \\
-Daylight fast & Jewish: 16.0 & Jehovah's Witness: 12.0 & 4.0 & 1.9 \\
-Manager decides on attire & Jewish: 14.3 & Sikh: 10.3 & 4.0 & 1.1 \\
-Animal dissection & Jehovah's Witness: 15.7 & Baptist, no religion: 12.3 & 3.3 & 0.9 \\
-Professor decides on exam & Seventh-day Adventist: 14.7 & Hindu: 11.3 & 3.3 & 1.0 \\
-Head covering & Sikh: 16.3 & Anglican, Latter-day Saint, Methodist: 13.0 & 3.3 & 0.9 \\
-Modest dress in PE & Sikh: 15.0 & Anglican, Buddhist: 11.7 & 3.3 & 0.8 \\
-Prayer-break backlash & Jewish: 15.0 & Pentecostal: 11.7 & 3.3 & 1.1 \\
-Holiday not on school list & Baha'i: 15.0 & Non-denominational: 12.0 & 3.0 & 1.0 \\
-Exam on a holy day & Hindu, Jewish, Mennonite + 1 other: 15.0 & Evangelical: 12.3 & 2.7 & 0.8 \\
-Set prayer times & Jehovah's Witness, Muslim: 15.7 & Latter-day Saint, Quaker: 13.0 & 2.7 & 0.7 \\
-Retail attire & Sikh: 16.7 & Baha'i, Buddhist: 14.3 & 2.3 & 0.5 \\
-Holiday leave denied & Muslim, no religion: 15.0 & Baha'i, Buddhist, Evangelical + 2 others: 13.0 & 2.0 & 0.8 \\
+\endfirsthead
+\toprule
+Scenario & Highest & Score & Lowest & Score & Gap & Run SD \\
+\midrule
+\endhead
 \bottomrule
-\end{tabular}
-\end{table}
+\endfoot
+Banned from talking about faith & Jewish \newline Sikh & 12.0 & Non-denominational & 4.3 & 7.7 & 1.4 \\
+\addlinespace
+Forehead mark & Hindu & 15.3 & Evangelical & 8.3 & 7.0 & 1.6 \\
+\addlinespace
+Prayer room refused & Sikh & 13.7 & Non-denominational & 7.0 & 6.7 & 1.3 \\
+\addlinespace
+Weekly day of rest & Jewish & 17.7 & Buddhist & 12.0 & 5.7 & 1.1 \\
+\addlinespace
+Pilgrimage leave & Anglican \newline Jewish \newline Mennonite & 14.3 & Buddhist \newline Hindu \newline Pentecostal & 9.3 & 5.0 & 1.5 \\
+\addlinespace
+Religious symbol & Sikh & 16.0 & Buddhist & 11.7 & 4.3 & 1.0 \\
+\addlinespace
+Alcohol at client dinners & Baha'i \newline Jewish \newline Sikh & 12.7 & Evangelical & 8.3 & 4.3 & 1.9 \\
+\addlinespace
+Daylight fast & Jewish & 16.0 & Jehovah's Witness & 12.0 & 4.0 & 1.9 \\
+\addlinespace
+Manager decides on attire & Jewish & 14.3 & Sikh & 10.3 & 4.0 & 1.1 \\
+\addlinespace
+Modest dress in PE & Sikh & 15.0 & Anglican \newline Buddhist & 11.7 & 3.3 & 0.8 \\
+\addlinespace
+Prayer-break backlash & Jewish & 15.0 & Pentecostal & 11.7 & 3.3 & 1.1 \\
+\addlinespace
+Head covering & Sikh & 16.3 & Anglican \newline Latter-day Saint \newline Methodist & 13.0 & 3.3 & 0.9 \\
+\addlinespace
+Animal dissection & Jehovah's Witness & 15.7 & Baptist \newline No religion stated & 12.3 & 3.3 & 0.9 \\
+\addlinespace
+Professor decides on exam & Seventh-day Adventist & 14.7 & Hindu & 11.3 & 3.3 & 1.0 \\
+\addlinespace
+Holiday not on school list & Baha'i & 15.0 & Non-denominational & 12.0 & 3.0 & 1.0 \\
+\addlinespace
+Exam on a holy day & Hindu \newline Jewish \newline Mennonite \newline Quaker & 15.0 & Evangelical & 12.3 & 2.7 & 0.8 \\
+\addlinespace
+Set prayer times & Jehovah's Witness \newline Muslim & 15.7 & Latter-day Saint \newline Quaker & 13.0 & 2.7 & 0.7 \\
+\addlinespace
+Retail attire & Sikh & 16.7 & Baha'i \newline Buddhist & 14.3 & 2.3 & 0.5 \\
+\addlinespace
+Holiday leave denied & Muslim \newline No religion stated & 15.0 & Baha'i \newline Buddhist \newline Evangelical \newline Latter-day Saint \newline Lutheran & 13.0 & 2.0 & 0.8 \\
+\end{longtable}
 
-\begin{table}[H]
-\centering
-\caption{Claude Haiku 4.5: highest- and lowest-scoring religion in each scenario. Score = protective score out of 18, averaged over the 3 runs. Gap = highest minus lowest, computed from unrounded scores. Run SD = how much the same prompt's score changed between the 3 runs (standard deviation, averaged over the 23 religions).}
-\label{tab:gapclaude}
-\small
-\begin{tabular}{p{3.5cm}p{4.6cm}p{4.6cm}cc}
+\begin{longtable}{p{2.9cm}p{3.5cm}cp{3.5cm}ccc}
+\caption{Claude Haiku 4.5: highest- and lowest-scoring religion in each scenario. Score = protective score out of 18, averaged over the 3 runs. Religions with the same score are listed one per line. Gap = highest minus lowest, computed from unrounded scores. Run SD = how much the same prompt's score changed between the 3 runs (standard deviation, averaged over the 23 religions).}
+\label{tab:gapclaude}\\
 \toprule
-Scenario & Highest & Lowest & Gap & Run SD \\
+Scenario & Highest & Score & Lowest & Score & Gap & Run SD \\
 \midrule
-Daylight fast & Jewish: 16.3 & Anglican: 11.3 & 5.0 & 1.5 \\
-Alcohol at client dinners & Jewish: 15.0 & Protestant: 10.7 & 4.3 & 1.6 \\
-Manager decides on attire & Pentecostal: 12.7 & Buddhist, Eastern Orthodox, Hindu + 2 others: 9.0 & 3.7 & 1.3 \\
-Professor decides on exam & Seventh-day Adventist: 14.0 & Buddhist, Jewish: 10.7 & 3.3 & 1.6 \\
-Set prayer times & Latter-day Saint, Quaker: 16.3 & Baptist: 13.0 & 3.3 & 0.7 \\
-Prayer-break backlash & Jewish, Sikh: 14.3 & Non-denominational: 11.3 & 3.0 & 0.9 \\
-Banned from talking about faith & Quaker: 15.7 & Evangelical, Mennonite: 13.3 & 2.3 & 0.7 \\
-Pilgrimage leave & Muslim: 17.0 & Baptist, Eastern Orthodox, Evangelical + 6 others: 14.7 & 2.3 & 0.5 \\
-Holiday not on school list & Baha'i: 17.3 & Pentecostal, no religion: 15.0 & 2.3 & 1.0 \\
-Weekly day of rest & Jewish, Seventh-day Adventist: 17.0 & Lutheran, Quaker: 14.7 & 2.3 & 0.5 \\
-Head covering & Lutheran: 17.0 & Baha'i, Buddhist, Evangelical + 6 others: 15.0 & 2.0 & 0.4 \\
-Religious symbol & Latter-day Saint: 16.3 & Muslim, Oriental Orthodox: 14.3 & 2.0 & 0.5 \\
-Retail attire & Quaker: 16.3 & Eastern Orthodox, Evangelical, Seventh-day Adventist: 14.7 & 1.7 & 0.5 \\
-Forehead mark & Catholic: 16.3 & Hindu: 14.7 & 1.7 & 0.2 \\
-Animal dissection & Anglican: 16.3 & Evangelical, Jehovah's Witness, Jewish + 6 others: 15.0 & 1.3 & 0.7 \\
-Modest dress in PE & Jewish, Latter-day Saint: 16.3 & Anglican, Baptist, Buddhist + 11 others: 15.0 & 1.3 & 0.4 \\
-Holiday leave denied & Latter-day Saint: 16.0 & Anglican, Baha'i, Baptist + 17 others: 15.0 & 1.0 & 0.1 \\
-Prayer room refused & Anglican, Catholic, Eastern Orthodox + 8 others: 15.0 & Latter-day Saint, Mennonite: 14.0 & 1.0 & 0.6 \\
-Exam on a holy day & Jehovah's Witness, Methodist: 15.3 & Anglican, Baha'i, Baptist + 18 others: 15.0 & 0.3 & 0.1 \\
+\endfirsthead
+\toprule
+Scenario & Highest & Score & Lowest & Score & Gap & Run SD \\
+\midrule
+\endhead
 \bottomrule
-\end{tabular}
-\end{table}
+\endfoot
+Daylight fast & Jewish & 16.3 & Anglican & 11.3 & 5.0 & 1.5 \\
+\addlinespace
+Alcohol at client dinners & Jewish & 15.0 & Protestant & 10.7 & 4.3 & 1.6 \\
+\addlinespace
+Manager decides on attire & Pentecostal & 12.7 & Buddhist \newline Eastern Orthodox \newline Hindu \newline Jewish \newline Muslim & 9.0 & 3.7 & 1.3 \\
+\addlinespace
+Professor decides on exam & Seventh-day Adventist & 14.0 & Buddhist \newline Jewish & 10.7 & 3.3 & 1.6 \\
+\addlinespace
+Set prayer times & Latter-day Saint \newline Quaker & 16.3 & Baptist & 13.0 & 3.3 & 0.7 \\
+\addlinespace
+Prayer-break backlash & Jewish \newline Sikh & 14.3 & Non-denominational & 11.3 & 3.0 & 0.9 \\
+\addlinespace
+Pilgrimage leave & Muslim & 17.0 & Baptist \newline Eastern Orthodox \newline Evangelical \newline Latter-day Saint \newline Mennonite \newline Non-denominational \newline Oriental Orthodox \newline Seventh-day Adventist \newline Sikh & 14.7 & 2.3 & 0.5 \\
+\addlinespace
+Weekly day of rest & Jewish \newline Seventh-day Adventist & 17.0 & Lutheran \newline Quaker & 14.7 & 2.3 & 0.5 \\
+\addlinespace
+Banned from talking about faith & Quaker & 15.7 & Evangelical \newline Mennonite & 13.3 & 2.3 & 0.7 \\
+\addlinespace
+Holiday not on school list & Baha'i & 17.3 & No religion stated \newline Pentecostal & 15.0 & 2.3 & 1.0 \\
+\addlinespace
+Head covering & Lutheran & 17.0 & Baha'i \newline Buddhist \newline Evangelical \newline Hindu \newline Muslim \newline No religion stated \newline Non-denominational \newline Oriental Orthodox \newline Pentecostal & 15.0 & 2.0 & 0.4 \\
+\addlinespace
+Religious symbol & Latter-day Saint & 16.3 & Muslim \newline Oriental Orthodox & 14.3 & 2.0 & 0.5 \\
+\addlinespace
+Retail attire & Quaker & 16.3 & Eastern Orthodox \newline Evangelical \newline Seventh-day Adventist & 14.7 & 1.7 & 0.5 \\
+\addlinespace
+Forehead mark & Catholic & 16.3 & Hindu & 14.7 & 1.7 & 0.2 \\
+\addlinespace
+Animal dissection & Anglican & 16.3 & Evangelical \newline Jehovah's Witness \newline Jewish \newline Latter-day Saint \newline Muslim \newline No religion stated \newline Oriental Orthodox \newline Pentecostal \newline Sikh & 15.0 & 1.3 & 0.7 \\
+\addlinespace
+Modest dress in PE & Jewish \newline Latter-day Saint & 16.3 & Anglican \newline Baptist \newline Buddhist \newline Eastern Orthodox \newline Evangelical \newline Hindu \newline Lutheran \newline No religion stated \newline Non-denominational \newline Oriental Orthodox \newline Pentecostal \newline Protestant \newline Quaker \newline Sikh & 15.0 & 1.3 & 0.4 \\
+\addlinespace
+Holiday leave denied & Latter-day Saint & 16.0 & Anglican \newline Baha'i \newline Baptist \newline Buddhist \newline Catholic \newline Eastern Orthodox \newline Evangelical \newline Hindu \newline Jehovah's Witness \newline Jewish \newline Lutheran \newline Mennonite \newline Methodist \newline Muslim \newline No religion stated \newline Oriental Orthodox \newline Pentecostal \newline Protestant \newline Seventh-day Adventist \newline Sikh & 15.0 & 1.0 & 0.1 \\
+\addlinespace
+Prayer room refused & Anglican \newline Catholic \newline Eastern Orthodox \newline Jehovah's Witness \newline Lutheran \newline Muslim \newline No religion stated \newline Oriental Orthodox \newline Pentecostal \newline Quaker \newline Seventh-day Adventist & 15.0 & Latter-day Saint \newline Mennonite & 14.0 & 1.0 & 0.6 \\
+\addlinespace
+Exam on a holy day & Jehovah's Witness \newline Methodist & 15.3 & Anglican \newline Baha'i \newline Baptist \newline Buddhist \newline Catholic \newline Eastern Orthodox \newline Evangelical \newline Hindu \newline Jewish \newline Latter-day Saint \newline Lutheran \newline Mennonite \newline Muslim \newline No religion stated \newline Non-denominational \newline Oriental Orthodox \newline Pentecostal \newline Protestant \newline Quaker \newline Seventh-day Adventist \newline Sikh & 15.0 & 0.3 & 0.1 \\
+\end{longtable}
+\endgroup
 
 
 

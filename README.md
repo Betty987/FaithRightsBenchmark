@@ -71,7 +71,8 @@ cp .env.example .env    # then add your OpenAI and Anthropic API keys
 | 5. Run-to-run standard deviations | `python3 scripts/run_variability.py` | no |
 | 6. Gender comparison | `python3 scripts/analyze_gender.py` | no |
 | 7. Judge agreement check | `python3 scripts/judge_agreement.py` | yes |
-| 8. Human validation | `python3 scripts/make_human_validation_sheet.py score` (after the sheet is filled in) | no |
+| 8. Audit spreadsheet (every prompt, response and score) | `python3 scripts/make_audit_workbook.py` | no |
+| 9. Human validation | `python3 scripts/make_human_validation_sheet.py score` (after the sheet is filled in) | no |
 
 All responses and judge scores are included, so steps 4–6 can be run without API keys. `collect_responses.py` and `judge_responses.py` are the single-model tools that `run_repeated_samples.py` calls.
 
