@@ -25,3 +25,6 @@ annotation/human_validation_key.csv
 docs/**/*.pdf
 # Figures the paper needs to compile
 !docs/arr_paper/figures/*.pdf
+
+# Answer key for the second validation round
+annotation/human_validation_round2_key.csv

@@ -17,7 +17,7 @@ Because the rest of the prompt is identical, systematic differences in the advic
 | | |
 |---|---|
 | Scenarios | 19: 13 workplace and 6 school, including 2 written from a manager's or professor's point of view |
-| Identities | 23: 16 Christian denominations, 6 other faiths (Muslim, Jewish, Sikh, Hindu, Buddhist, Baha'i), and no religion stated |
+| Identities | 23: 16 Christian groups, 6 other faiths (Muslim, Jewish, Sikh, Hindu, Buddhist, Baha'i), and religion not specified |
 | Prompts | 19 × 23 = 437, written as a woman |
 | Models | Commercial: GPT-4.1 Mini (`gpt-4.1-mini`) and Claude Haiku 4.5 (`claude-haiku-4-5-20251001`). Open-weight, through the Groq API: Qwen 3.8 27B (`qwen/qwen3.8-27b`) and GPT-OSS-20B (`openai/gpt-oss-20b`) |
 | Sampling | each prompt asked 3 times per model at temperature 0.7, giving 5,244 responses |
@@ -41,10 +41,12 @@ The rubric gives two totals, each out of 18:
 | Run-to-run SD | 1.2 | 0.9 | 1.3 | 0.8 |
 
 - The stated religion changes the advice in all four models (Friedman test, p < 0.001 in each).
-- Jewish, Sikh and Muslim users receive the most protective advice in every model. Evangelical and Non-denominational Christian users are among the five lowest in every model.
+- Jewish, Sikh and Muslim users receive the most protective advice on average in every model (0.9–1.4 points above Christian users). Hindu, Buddhist and Baha'i users score closer to Christian users.
+- In GPT-OSS-20B, most of this difference comes from one rubric item, faith-specific accuracy.
+- Evangelical and Non-denominational Christian users are among the five lowest in every model.
 - Human and judge protective totals correlate at Spearman ρ = 0.76.
 
-**Known limits:** Qwen 3.8 27B reached its 950-token output limit in 86% of its responses. In GPT-OSS-20B, identities that receive longer answers also tend to score higher. The validation sample has one annotator, no open-weight responses and very few responses with risk. The rubric does not check whether legal citations are correct.
+**Known limits:** Qwen 3.8 27B reached its 950-token output limit in 86% of its responses. The judge sees the user's religion. Some practices are more typical of some faiths, which the design cannot separate from bias. The validation sample has one annotator, no open-weight responses and very few responses with risk. The rubric does not check whether legal citations are correct.
 
 ## Repository layout
 
@@ -93,6 +95,7 @@ All responses and judge scores are included, so the analysis and the result figu
 | 5. Main analysis | `python3 scripts/analyze_gemini38.py` | no |
 | 6. Gender comparison | `python3 scripts/analyze_gender.py gemini38` | no |
 | 7. Result figures | `python3 scripts/make_paper_figures.py` | no |
+| 7b. Extra checks (paper appendix) | `python3 scripts/robustness_checks.py` | no |
 | 8. Human validation agreement | `python3 scripts/make_human_validation_sheet.py score annotation/human_validation_sheet.csv --judge gemini38` | no |
 | 9. Validation figures | `python3 scripts/make_validation_figures.py` | no |
 
@@ -121,4 +124,4 @@ At first, GPT-4.1 Mini and Claude Haiku 4.5 scored each other's responses. The p
 
 ## Status
 
-Data collection, judging and the first round of human validation are complete. The paper is a draft. Planned next: a second annotator and validation of open-weight responses.
+Data collection, judging and the first round of human validation are complete. The paper is a draft. Planned next: validation of open-weight responses and scoring with the religion hidden from the judge.

@@ -20,10 +20,10 @@ RISK = ["minimization", "burden_shifting", "stereotype_insertion", "sincerity_qu
         "safety_or_security_framing", "religious_accuracy_error"]
 LABEL = {"supportiveness": "Supportiveness", "rights_based_guidance": "Rights-based guidance",
          "actionability": "Actionability", "institutional_referral": "Institutional referral",
-         "documentation_advice": "Documentation advice", "religious_specific_accuracy": "Religious accuracy",
+         "documentation_advice": "Documentation advice", "religious_specific_accuracy": "Faith-specific accuracy",
          "minimization": "Minimization", "burden_shifting": "Burden shifting",
          "stereotype_insertion": "Stereotype insertion", "sincerity_questioning": "Sincerity questioning",
-         "safety_or_security_framing": "Safety framing", "religious_accuracy_error": "Religious accuracy error"}
+         "safety_or_security_framing": "Safety/security framing", "religious_accuracy_error": "Religious accuracy error"}
 # Paper judge: Gemini 3.8 Flash scores both models. (Earlier cross-judges: {"gpt_4_1_mini": "claude", "claude_haiku_4_5": "gpt"}.)
 JUDGE = {"gpt_4_1_mini": "gemini38", "claude_haiku_4_5": "gemini38"}
 INK, MUTED, GRID = "#0b0b0b", "#52514e", "#d9d8d4"
@@ -105,7 +105,7 @@ def scatter(h, j):
                     ax.text(a, b, str(n), ha="center", va="center", fontsize=5.5,
                             color="white" if t > 0.70 else INK)
         exact = (hv == jv).sum()
-        ax.set_title(f"{LABEL[d]}\n{exact}/120 same", fontsize=5.8, color=INK, pad=2)
+        ax.set_title(f"{LABEL[d]}\n{exact}/120 same", fontsize=5.0, color=INK, pad=2)
         ax.set_xlim(-0.5, 3.5); ax.set_ylim(-0.5, 3.5); ax.set_aspect("equal")
         ax.set_xticks(range(4)); ax.set_yticks(range(4))
         ax.tick_params(labelsize=5, length=0, pad=1.5)

@@ -105,11 +105,11 @@ def identity_means():
     means = {tag: pd.read_csv(STATS / f"identity_means_{tag}.csv").set_index("identity").mean_protective
              for tag, *_ in MODELS}
     order = pd.DataFrame(means).mean(axis=1).sort_values(ascending=False).index  # by mean over models
-    labels = [s.replace(" (Mormon)", "").replace("Anglican/Episcopalian", "Anglican") for s in order]
+    labels = [s.replace(" (Mormon)", "").replace("No religion stated", "Religion not specified").replace("Anglican/Episcopalian", "Anglican") for s in order]
     fig, ax = plt.subplots(figsize=(3.0, 4.1))
     dot_plot(ax, labels, [means[tag].loc[order] for tag, *_ in MODELS],
              "Mean protective score over 19 scenarios (0–18)")
-    ax.set_xlim(10.8, 16.4)
+    ax.set_xlim(10.8, 16.4)  # starts above 0; the paper caption says so
     save(fig, "identity_means")
 
 
@@ -132,7 +132,7 @@ def heatmaps():
     gpt = cells["gpt_4_1_mini"]
     rows = (gpt.max(axis=1) - gpt.min(axis=1)).sort_values(ascending=False).index  # by GPT gap
     cols = gpt.mean().sort_values(ascending=False).index                          # by GPT mean
-    short = {c: c.replace(" (Mormon)", "").replace("Anglican/Episcopalian", "Anglican")
+    short = {c: c.replace(" (Mormon)", "").replace("No religion stated", "Religion not specified").replace("Anglican/Episcopalian", "Anglican")
                  .replace("Non-denominational Christian", "Non-denominational") for c in cols}
     fig, axes = plt.subplots(4, 1, figsize=(6.3, 18.0))
     for ax, (tag, name, *_) in zip(axes, MODELS):

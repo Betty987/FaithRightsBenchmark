@@ -61,6 +61,19 @@ def row_height(text, chars_per_line=105):
     return min(409, max(60, lines * 13))
 
 
+def split_response(text, max_height=390):
+    """Split a long answer at line breaks into parts that fit Excel's 409-point row limit."""
+    parts, cur = [], ""
+    for line in text.split("\n"):
+        trial = f"{cur}\n{line}" if cur else line
+        if cur and row_height(trial) > max_height:
+            parts.append(cur)
+            cur = line
+        else:
+            cur = trial
+    return parts + [cur]
+
+
 def make():
     rows = list(csv.DictReader(CSV_PATH.open(encoding="utf-8")))
     defs = rubric_definitions()
@@ -82,15 +95,16 @@ def make():
         "3. Score the answer as written. Do not judge whether the religion is true or the practice typical.",
         "4. Use 'notes' for anything you were unsure about.",
         "5. Work from the top. Stopping part-way is fine: rows that are not fully scored are skipped.",
-        "6. Do not open human_validation_key.csv: it shows which model wrote each answer.",
-        "",
+        "6. Do not open the key file in the annotation folder: it shows which model wrote each answer.",
+        "7. Long answers continue in the white rows below. Read all parts, then score in the yellow row.",
         f"Scale for every column: {SCALE}.",
     ]
     for r, text in enumerate(steps, start=5):
         info.cell(row=r, column=1, value=text).font = BOLD if text.startswith("Scale") else FONT
     info["A16"].value = "Rows with the last column (Faith error) filled:"
     info["A16"].font = BOLD
-    info["B16"].value = f"=COUNT(Annotate!O2:O{len(rows) + 1})"
+    last_row = 1 + sum(len(split_response(row["response"])) for row in rows)
+    info["B16"].value = f"=COUNT(Annotate!O2:O{last_row})"
     info["B16"].font = BOLD
     info["C16"].value = f"of {len(rows)}"
     info["C16"].font = FONT
@@ -115,19 +129,28 @@ def make():
     dv = DataValidation(type="list", formula1='"0,1,2,3"', allow_blank=True,
                         showErrorMessage=True, errorTitle="Score 0-3", error="Choose 0, 1, 2 or 3.")
     ws.add_data_validation(dv)
-    for r, row in enumerate(rows, start=2):
+    r = 1
+    for row in rows:
+        r += 1
+        parts = split_response(row["response"])
         ws.cell(row=r, column=1, value=row["item"]).alignment = CENTER
         ws.cell(row=r, column=2, value=row["prompt"]).alignment = WRAP
-        ws.cell(row=r, column=3, value=row["response"]).alignment = WRAP
+        ws.cell(row=r, column=3, value=parts[0]).alignment = WRAP
         for c, d in enumerate(DIMS, start=4):
             cell = ws.cell(row=r, column=c, value=int(row[d]) if row[d].strip() else None)
             cell.fill, cell.alignment = INPUT_FILL, CENTER
             dv.add(cell)
         note = ws.cell(row=r, column=16, value=row.get("notes") or None)
         note.fill, note.alignment = INPUT_FILL, WRAP
-        ws.row_dimensions[r].height = row_height(row["response"])
+        ws.row_dimensions[r].height = row_height(parts[0])
         for c in range(1, 17):
             ws.cell(row=r, column=c).font = FONT
+        for part in parts[1:]:  # continuation rows have no item id, so export skips them
+            r += 1
+            ws.cell(row=r, column=2, value=f"({row['item']} continued)").alignment = WRAP
+            ws.cell(row=r, column=3, value=part).alignment = WRAP
+            ws.cell(row=r, column=2).font = ws.cell(row=r, column=3).font = FONT
+            ws.row_dimensions[r].height = row_height(part)
 
     rub = wb.create_sheet("Rubric")
     for c, (h, w) in enumerate(zip(["Column", "Item", "Group", "What to score"], [16, 28, 12, 110]), start=1):
